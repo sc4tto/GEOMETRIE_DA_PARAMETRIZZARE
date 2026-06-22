@@ -1,0 +1,10 @@
+{
+  "indice_globale": 57,
+  "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+  "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/057_Sfera_con_rumore",
+  "nome": "Sfera con rumore",
+  "famiglia": "Deformazioni procedurali",
+  "rappresentazione": "radiale + noise",
+  "stato": "VARIANTE_GENERATIVA",
+  "note": "Richiede funzione noise."
+}

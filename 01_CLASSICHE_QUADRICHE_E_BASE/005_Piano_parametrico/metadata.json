@@ -1,0 +1,10 @@
+{
+  "indice_globale": 5,
+  "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+  "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/005_Piano_parametrico",
+  "nome": "Piano parametrico",
+  "famiglia": "Superfici base",
+  "rappresentazione": "parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Dominio rettangolare o libero."
+}

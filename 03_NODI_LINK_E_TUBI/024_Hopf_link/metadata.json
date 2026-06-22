@@ -1,0 +1,10 @@
+{
+  "indice_globale": 24,
+  "categoria": "03_NODI_LINK_E_TUBI",
+  "cartella": "03_NODI_LINK_E_TUBI/024_Hopf_link",
+  "nome": "Hopf link",
+  "famiglia": "Link",
+  "rappresentazione": "curve + tubi",
+  "stato": "FORMULA_NOTA",
+  "note": "Due circonferenze concatenate."
+}

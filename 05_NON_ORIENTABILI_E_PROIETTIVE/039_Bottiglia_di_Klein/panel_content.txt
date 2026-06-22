@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+39
+
+CATEGORIA
+---------
+05_NON_ORIENTABILI_E_PROIETTIVE
+
+NOME FORMA
+----------
+Bottiglia di Klein
+
+FAMIGLIA
+--------
+Non orientabili chiuse
+
+RAPPRESENTAZIONE TARGET
+----------------------
+immersione parametrica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+In R3 si auto-interseca.

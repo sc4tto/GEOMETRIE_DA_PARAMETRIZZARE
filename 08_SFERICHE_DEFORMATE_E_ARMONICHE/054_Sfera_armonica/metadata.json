@@ -1,0 +1,10 @@
+{
+  "indice_globale": 54,
+  "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+  "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/054_Sfera_armonica",
+  "nome": "Sfera armonica",
+  "famiglia": "Armoniche sferiche",
+  "rappresentazione": "radiale su sfera",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "r = f(theta, phi)."
+}

@@ -1,0 +1,10 @@
+{
+  "indice_globale": 94,
+  "categoria": "16_ARCHITETTONICHE_E_FORM_FINDING",
+  "cartella": "16_ARCHITETTONICHE_E_FORM_FINDING/094_Membrana_tensile",
+  "nome": "Membrana tensile",
+  "famiglia": "Form finding",
+  "rappresentazione": "mesh + simulazione",
+  "stato": "DA_APPROFONDIRE",
+  "note": "Richiede vincoli e rilassamento."
+}

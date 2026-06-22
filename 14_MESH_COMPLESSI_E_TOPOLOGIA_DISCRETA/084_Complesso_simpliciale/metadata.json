@@ -1,0 +1,10 @@
+{
+  "indice_globale": 84,
+  "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+  "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/084_Complesso_simpliciale",
+  "nome": "Complesso simpliciale",
+  "famiglia": "Topologia discreta",
+  "rappresentazione": "vertici spigoli facce",
+  "stato": "ASTRATTA_DISCRETA",
+  "note": "Struttura combinatoria."
+}

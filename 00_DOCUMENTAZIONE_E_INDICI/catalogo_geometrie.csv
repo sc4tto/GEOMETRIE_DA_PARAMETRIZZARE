@@ -1,0 +1,105 @@
+indice_globale,categoria,cartella,nome,famiglia,rappresentazione,stato,note
+1,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/001_Sfera,Sfera,Quadriche / superfici classiche,parametrica e implicita,FORMULA_NOTA,Base per deformazioni radiali.
+2,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/002_Ellissoide,Ellissoide,Quadriche,parametrica e implicita,FORMULA_NOTA,Scala anisotropa della sfera.
+3,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/003_Cilindro,Cilindro,Quadriche / rigate,parametrica,FORMULA_NOTA,Superficie rigata e sviluppabile.
+4,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/004_Cono,Cono,Quadriche / rigate,parametrica,FORMULA_NOTA,Superficie rigata e sviluppabile.
+5,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/005_Piano_parametrico,Piano parametrico,Superfici base,parametrica,FORMULA_NOTA,Dominio rettangolare o libero.
+6,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/006_Disco_parametrico,Disco parametrico,Superfici base,parametrica polare,FORMULA_NOTA,Superficie con bordo.
+7,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/007_Annulus_parametrico,Annulus parametrico,Superfici base,parametrica polare,FORMULA_NOTA,Anello piano.
+8,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/008_Paraboloide_ellittico,Paraboloide ellittico,Quadriche,esplicita o parametrica,FORMULA_NOTA,Tipo z = ax^2 + by^2.
+9,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/009_Paraboloide_iperbolico,Paraboloide iperbolico,Quadriche / rigate,esplicita o parametrica,FORMULA_NOTA,Sella classica.
+10,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/010_Iperboloide_a_una_falda,Iperboloide a una falda,Quadriche / rigate,parametrica e implicita,FORMULA_NOTA,Superficie rigata.
+11,01_CLASSICHE_QUADRICHE_E_BASE,01_CLASSICHE_QUADRICHE_E_BASE/011_Iperboloide_a_due_falde,Iperboloide a due falde,Quadriche,parametrica e implicita,FORMULA_NOTA,Due componenti separate.
+12,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/012_Toro_standard,Toro standard,Superfici orientabili / genere 1,parametrica,FORMULA_NOTA,Toro classico.
+13,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/013_Toro_ellittico,Toro ellittico,Toro deformato,parametrica,FORMULA_NOTA,Sezione ellittica.
+14,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/014_Horn_torus,Horn torus,Toro limite,parametrica,FORMULA_NOTA,Raggio maggiore uguale al minore.
+15,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/015_Spindle_torus,Spindle torus,Toro auto-intersecante,parametrica,FORMULA_NOTA,Raggio minore maggiore del raggio maggiore.
+16,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/016_Clifford_torus,Clifford torus,Toro in S3 / proiezione,parametrica / proiezione,DA_APPROFONDIRE,"Naturale in S3, da proiettare in R3."
+17,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/017_Doppio_toro_genere_2,Doppio toro genere 2,Superfici orientabili di genere alto,mesh o implicita,DA_PARAMETRIZZARE,Non semplice come parametrizzazione globale singola.
+18,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/018_Triplo_toro_genere_3,Triplo toro genere 3,Superfici orientabili di genere alto,mesh o implicita,DA_PARAMETRIZZARE,Topologia con tre manici.
+19,02_TOROIDALI_E_ORIENTABILI,02_TOROIDALI_E_ORIENTABILI/019_Handlebody_parametrico,Handlebody parametrico,Topologia / solidi con manici,mesh / booleana / implicita,DA_PARAMETRIZZARE,Piu' naturale come solido o mesh.
+20,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/020_Trefoil_knot_tube,Trefoil knot tube,Teoria dei nodi / tubo su curva,curva + sezione,FORMULA_NOTA,Tubo attorno a nodo trifoglio.
+21,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/021_Cinquefoil_knot_tube,Cinquefoil knot tube,Teoria dei nodi / nodo torico,curva + sezione,FORMULA_NOTA,"Nodo torico 5,2 o simile."
+22,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/022_Torus_knot_p_q,Torus knot p q,Nodi torici,curva + tubo,FORMULA_NOTA,Famiglia parametrica con interi p e q.
+23,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/023_Figure_eight_knot_tube,Figure eight knot tube,Teoria dei nodi,curva + tubo,DA_PARAMETRIZZARE,"Nodo 4_1, non torico."
+24,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/024_Hopf_link,Hopf link,Link,curve + tubi,FORMULA_NOTA,Due circonferenze concatenate.
+25,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/025_Borromean_rings,Borromean rings,Link,curve + tubi,DA_PARAMETRIZZARE,Tre anelli inseparabili globalmente.
+26,03_NODI_LINK_E_TUBI,03_NODI_LINK_E_TUBI/026_Lissajous_knot_tube,Lissajous knot tube,Curve armoniche / nodi,curva + tubo,FORMULA_NOTA,Curve sinusoidali 3D.
+27,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/027_Catenoide,Catenoide,Superfici minime,parametrica,FORMULA_NOTA,Superficie minima classica.
+28,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/028_Elicoide,Elicoide,Superfici minime / rigate,parametrica,FORMULA_NOTA,Superficie minima rigata.
+29,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/029_Enneper,Enneper,Superfici minime,parametrica,FORMULA_NOTA,Auto-intersecante.
+30,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/030_Scherk_prima_superficie,Scherk prima superficie,Superfici minime,esplicita / implicita,FORMULA_NOTA,Superficie minima periodica.
+31,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/031_Scherk_seconda_superficie,Scherk seconda superficie,Superfici minime,parametrica / implicita,DA_PARAMETRIZZARE,Variante periodica.
+32,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/032_Riemann_minimal_surface,Riemann minimal surface,Superfici minime,complessa / numerica,DA_APPROFONDIRE,Richiede formule specializzate.
+33,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/033_Costa_surface,Costa surface,Superfici minime moderne,numerica / Weierstrass,DA_APPROFONDIRE,Non banale per script semplice.
+34,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/034_Gyroid,Gyroid,Superfici minime periodiche TPMS,implicita,FORMULA_NOTA,Approssimazione implicita trigonometrica.
+35,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/035_Schwarz_P_surface,Schwarz P surface,TPMS,implicita,FORMULA_NOTA,Superficie periodica.
+36,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/036_Schwarz_D_surface,Schwarz D surface,TPMS,implicita,FORMULA_NOTA,Superficie periodica diamond.
+37,04_SUPERFICI_MINIME,04_SUPERFICI_MINIME/037_Henneberg_surface,Henneberg surface,Superfici minime non orientabili,parametrica,DA_PARAMETRIZZARE,Da verificare formula e dominio.
+38,05_NON_ORIENTABILI_E_PROIETTIVE,05_NON_ORIENTABILI_E_PROIETTIVE/038_Nastro_di_Mobius,Nastro di Mobius,Non orientabili con bordo,parametrica,FORMULA_NOTA,Una sola faccia e un solo bordo.
+39,05_NON_ORIENTABILI_E_PROIETTIVE,05_NON_ORIENTABILI_E_PROIETTIVE/039_Bottiglia_di_Klein,Bottiglia di Klein,Non orientabili chiuse,immersione parametrica,FORMULA_NOTA,In R3 si auto-interseca.
+40,05_NON_ORIENTABILI_E_PROIETTIVE,05_NON_ORIENTABILI_E_PROIETTIVE/040_Cross_cap,Cross cap,Piano proiettivo reale / singolarita',parametrica,FORMULA_NOTA,Immersione singolare.
+41,05_NON_ORIENTABILI_E_PROIETTIVE,05_NON_ORIENTABILI_E_PROIETTIVE/041_Roman_surface_Steiner,Roman surface Steiner,Piano proiettivo reale,parametrica / implicita,DA_PARAMETRIZZARE,Superficie di Steiner.
+42,05_NON_ORIENTABILI_E_PROIETTIVE,05_NON_ORIENTABILI_E_PROIETTIVE/042_Boy_surface,Boy surface,Piano proiettivo reale,parametrica complessa,DA_APPROFONDIRE,Immersione senza bordo; formula non elementare.
+43,05_NON_ORIENTABILI_E_PROIETTIVE,05_NON_ORIENTABILI_E_PROIETTIVE/043_Piano_proiettivo_reale_RP2,Piano proiettivo reale RP2,Topologia proiettiva,astratta / immersione,ASTRATTA_NON_3D_DIRETTA,Non embeddabile in R3 senza auto-intersezioni.
+44,06_RIGATE_E_SVILUPPABILI,06_RIGATE_E_SVILUPPABILI/044_Superficie_rigata_generica,Superficie rigata generica,Rigate,a(u)+v*b(u),FORMULA_NOTA,Schema base per generatrici lineari.
+45,06_RIGATE_E_SVILUPPABILI,06_RIGATE_E_SVILUPPABILI/045_Plucker_conoid,Plucker conoid,Conoidi / rigate,parametrica,FORMULA_NOTA,Superficie rigata classica.
+46,06_RIGATE_E_SVILUPPABILI,06_RIGATE_E_SVILUPPABILI/046_Tangent_developable,Tangent developable,Sviluppabili,curva + tangente,FORMULA_NOTA,Generata dalle tangenti di una curva.
+47,06_RIGATE_E_SVILUPPABILI,06_RIGATE_E_SVILUPPABILI/047_Developable_da_curva_spaziale,Developable da curva spaziale,Sviluppabili,curva + frame,DA_PARAMETRIZZARE,Dipende dalla curva guida.
+48,06_RIGATE_E_SVILUPPABILI,06_RIGATE_E_SVILUPPABILI/048_Conoide_sinusoidale,Conoide sinusoidale,Rigate generative,parametrica,VARIANTE_GENERATIVA,Utile per architettura e pattern.
+49,07_SPIRALI_CONCHIGLIE_E_CRESCITA,07_SPIRALI_CONCHIGLIE_E_CRESCITA/049_Spirale_archimedea_estrusa,Spirale archimedea estrusa,Spirali,curva + sweep,FORMULA_NOTA,r = a + b*t.
+50,07_SPIRALI_CONCHIGLIE_E_CRESCITA,07_SPIRALI_CONCHIGLIE_E_CRESCITA/050_Spirale_logaritmica,Spirale logaritmica,Spirali,curva + sweep,FORMULA_NOTA,r = a*exp(b*t).
+51,07_SPIRALI_CONCHIGLIE_E_CRESCITA,07_SPIRALI_CONCHIGLIE_E_CRESCITA/051_Conchiglia_logaritmica,Conchiglia logaritmica,Crescita naturale,parametrica,DA_PARAMETRIZZARE,Modello shell parametrico.
+52,07_SPIRALI_CONCHIGLIE_E_CRESCITA,07_SPIRALI_CONCHIGLIE_E_CRESCITA/052_Superficie_di_Dini,Superficie di Dini,Superfici a curvatura negativa,parametrica,FORMULA_NOTA,Superficie elicoidale con crescita logaritmica.
+53,07_SPIRALI_CONCHIGLIE_E_CRESCITA,07_SPIRALI_CONCHIGLIE_E_CRESCITA/053_Elicospirale_tubolare,Elicospirale tubolare,Curve spaziali + tubi,curva + tubo,FORMULA_NOTA,Elica con raggio variabile.
+54,08_SFERICHE_DEFORMATE_E_ARMONICHE,08_SFERICHE_DEFORMATE_E_ARMONICHE/054_Sfera_armonica,Sfera armonica,Armoniche sferiche,radiale su sfera,DA_PARAMETRIZZARE,"r = f(theta, phi)."
+55,08_SFERICHE_DEFORMATE_E_ARMONICHE,08_SFERICHE_DEFORMATE_E_ARMONICHE/055_Sfera_ondulata,Sfera ondulata,Deformazioni radiali,parametrica,VARIANTE_GENERATIVA,Sfera con perturbazione sinusoidale.
+56,08_SFERICHE_DEFORMATE_E_ARMONICHE,08_SFERICHE_DEFORMATE_E_ARMONICHE/056_Sfera_geodetica,Sfera geodetica,Mesh / triangolazioni,mesh,DA_PARAMETRIZZARE,Piu' naturale come mesh triangolata.
+57,08_SFERICHE_DEFORMATE_E_ARMONICHE,08_SFERICHE_DEFORMATE_E_ARMONICHE/057_Sfera_con_rumore,Sfera con rumore,Deformazioni procedurali,radiale + noise,VARIANTE_GENERATIVA,Richiede funzione noise.
+58,09_SUPERQUADRICHE_E_SUPERFORMULA,09_SUPERQUADRICHE_E_SUPERFORMULA/058_Superellissoide,Superellissoide,Superquadriche,parametrica,FORMULA_NOTA,Esponenti controllano squadratura.
+59,09_SUPERQUADRICHE_E_SUPERFORMULA,09_SUPERQUADRICHE_E_SUPERFORMULA/059_Supercilindro,Supercilindro,Superquadriche,parametrica,FORMULA_NOTA,Sezioni superellittiche.
+60,09_SUPERQUADRICHE_E_SUPERFORMULA,09_SUPERQUADRICHE_E_SUPERFORMULA/060_Supertoroide,Supertoroide,Superquadriche toroidali,parametrica,FORMULA_NOTA,Toro con esponenti superellittici.
+61,09_SUPERQUADRICHE_E_SUPERFORMULA,09_SUPERQUADRICHE_E_SUPERFORMULA/061_Superformula_2D,Superformula 2D,Gielis / forme organiche,polare,FORMULA_NOTA,Base per profili planari.
+62,09_SUPERQUADRICHE_E_SUPERFORMULA,09_SUPERQUADRICHE_E_SUPERFORMULA/062_Superformula_3D,Superformula 3D,Gielis / forme organiche,sferica,DA_PARAMETRIZZARE,Estensione 3D tramite due superformule.
+63,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/063_Whitney_umbrella,Whitney umbrella,Singolarita',parametrica / implicita,FORMULA_NOTA,Pinch point.
+64,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/064_Monkey_saddle,Monkey saddle,Superfici algebriche,esplicita,FORMULA_NOTA,Sella con tre valli.
+65,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/065_Swallowtail,Swallowtail,Catastrofi / singolarita',parametrica,DA_PARAMETRIZZARE,Singolarita' catastrofica.
+66,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/066_Cayley_cubic,Cayley cubic,Superfici algebriche,implicita,DA_PARAMETRIZZARE,Cubica con nodi.
+67,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE,10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/067_Metaballs_implicite,Metaballs implicite,Level set / SDF,implicita,FORMULA_NOTA,Somma di campi scalari.
+68,11_FRATTALI_E_RICORSIVE,11_FRATTALI_E_RICORSIVE/068_Menger_sponge,Menger sponge,Frattali 3D,ricorsiva / mesh,DA_PARAMETRIZZARE,Non superficie parametrica semplice.
+69,11_FRATTALI_E_RICORSIVE,11_FRATTALI_E_RICORSIVE/069_Sierpinski_tetrahedron,Sierpinski tetrahedron,Frattali 3D,ricorsiva / mesh,DA_PARAMETRIZZARE,Costruzione iterativa.
+70,11_FRATTALI_E_RICORSIVE,11_FRATTALI_E_RICORSIVE/070_Koch_surface,Koch surface,Frattali,ricorsiva,DA_PARAMETRIZZARE,Richiede algoritmo iterativo.
+71,11_FRATTALI_E_RICORSIVE,11_FRATTALI_E_RICORSIVE/071_Julia_terrain,Julia terrain,Frattali / campi scalari,campo + altezza,DA_PARAMETRIZZARE,Visualizzabile come heightfield.
+72,11_FRATTALI_E_RICORSIVE,11_FRATTALI_E_RICORSIVE/072_Mandelbrot_heightfield,Mandelbrot heightfield,Frattali / campi scalari,campo + altezza,DA_PARAMETRIZZARE,Non e' superficie classica liscia.
+73,12_ONDE_CAMPI_E_PATTERN,12_ONDE_CAMPI_E_PATTERN/073_Griglia_sinusoidale,Griglia sinusoidale,Campi scalari,"z=f(x,y)",FORMULA_NOTA,Heightfield.
+74,12_ONDE_CAMPI_E_PATTERN,12_ONDE_CAMPI_E_PATTERN/074_Interferenza_radiale,Interferenza radiale,Onde,"z=f(x,y)",FORMULA_NOTA,Somma di onde circolari.
+75,12_ONDE_CAMPI_E_PATTERN,12_ONDE_CAMPI_E_PATTERN/075_Superficie_di_Bessel,Superficie di Bessel,Funzioni speciali,z=f(r),FORMULA_NOTA,Richiede funzione di Bessel.
+76,12_ONDE_CAMPI_E_PATTERN,12_ONDE_CAMPI_E_PATTERN/076_Gaussian_bumps,Gaussian bumps,Campi scalari,"z=f(x,y)",FORMULA_NOTA,Somma di gaussiane.
+77,12_ONDE_CAMPI_E_PATTERN,12_ONDE_CAMPI_E_PATTERN/077_Voronoi_relief,Voronoi relief,Pattern computazionale,mesh / campo,DA_PARAMETRIZZARE,Richiede generazione Voronoi.
+78,12_ONDE_CAMPI_E_PATTERN,12_ONDE_CAMPI_E_PATTERN/078_Reaction_diffusion_surface,Reaction diffusion surface,Pattern dinamici,simulazione / campo,DA_APPROFONDIRE,Non e' formula statica semplice.
+79,13_CAD_SPLINE_E_SUBDIVISION,13_CAD_SPLINE_E_SUBDIVISION/079_Superficie_di_Bezier,Superficie di Bezier,CAD / superfici polinomiali,punti di controllo,FORMULA_NOTA,Patch Bezier bicubica o generale.
+80,13_CAD_SPLINE_E_SUBDIVISION,13_CAD_SPLINE_E_SUBDIVISION/080_Superficie_B_spline,Superficie B-spline,CAD / spline,punti di controllo + nodi,FORMULA_NOTA,Base per NURBS.
+81,13_CAD_SPLINE_E_SUBDIVISION,13_CAD_SPLINE_E_SUBDIVISION/081_Superficie_NURBS,Superficie NURBS,CAD,punti pesati + nodi,DA_APPROFONDIRE,Richiede pesi e knot vector.
+82,13_CAD_SPLINE_E_SUBDIVISION,13_CAD_SPLINE_E_SUBDIVISION/082_Coons_patch,Coons patch,CAD / interpolazione bordi,curve bordo,DA_PARAMETRIZZARE,Patch definita da quattro curve.
+83,13_CAD_SPLINE_E_SUBDIVISION,13_CAD_SPLINE_E_SUBDIVISION/083_Catmull_Clark_subdivision,Catmull Clark subdivision,Subdivision surfaces,mesh iterativa,DA_PARAMETRIZZARE,Algoritmo iterativo.
+84,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/084_Complesso_simpliciale,Complesso simpliciale,Topologia discreta,vertici spigoli facce,ASTRATTA_DISCRETA,Struttura combinatoria.
+85,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/085_Mesh_triangolare_generica,Mesh triangolare generica,Mesh,V E F,FORMATO_DATI,Richiede vertici e facce.
+86,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/086_Mesh_quadrangolare_generica,Mesh quadrangolare generica,Mesh,V E F,FORMATO_DATI,Utile per SubD e CAD organico.
+87,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/087_Triangolazione_Delaunay,Triangolazione Delaunay,Geometria computazionale,algoritmica,DA_PARAMETRIZZARE,Da punti a triangolazione.
+88,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA,14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/088_Diagramma_Voronoi_3D,Diagramma Voronoi 3D,Geometria computazionale,algoritmica,DA_PARAMETRIZZARE,Celle da siti.
+89,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/089_Sfera_S3,Sfera S3,Varieta' 3D,astratta / proiezione,ASTRATTA_NON_R3,Richiede proiezione o sezioni.
+90,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/090_Spazi_lente,Spazi lente,Topologia 3D,quoziente,ASTRATTA_NON_R3,Non direttamente superficie R3.
+91,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/091_Superficie_iperbolica_compatta,Superficie iperbolica compatta,Geometria iperbolica,mesh / modello astratto,DA_APPROFONDIRE,Visualizzabile con modelli o immersioni.
+92,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE,15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/092_Calabi_Yau_visualizzazione,Calabi Yau visualizzazione,Geometria complessa,sezione/proiezione,ASTRATTA_NON_R3,Solo visualizzazioni parziali.
+93,16_ARCHITETTONICHE_E_FORM_FINDING,16_ARCHITETTONICHE_E_FORM_FINDING/093_Gridshell,Gridshell,Architettura geometrica,mesh / curve,DA_PARAMETRIZZARE,Struttura reticolare curva.
+94,16_ARCHITETTONICHE_E_FORM_FINDING,16_ARCHITETTONICHE_E_FORM_FINDING/094_Membrana_tensile,Membrana tensile,Form finding,mesh + simulazione,DA_APPROFONDIRE,Richiede vincoli e rilassamento.
+95,16_ARCHITETTONICHE_E_FORM_FINDING,16_ARCHITETTONICHE_E_FORM_FINDING/095_Cupola_geodetica,Cupola geodetica,Strutture triangolate,mesh,DA_PARAMETRIZZARE,Suddivisione della sfera.
+96,16_ARCHITETTONICHE_E_FORM_FINDING,16_ARCHITETTONICHE_E_FORM_FINDING/096_Shell_funicolare,Shell funicolare,Strutture,mesh + equilibrio,DA_APPROFONDIRE,Piu' simulazione che formula diretta.
+97,17_CURVE_FRAME_TUBI_OFFSET,17_CURVE_FRAME_TUBI_OFFSET/097_Tube_surface_generica,Tube surface generica,Tubi su curve,curva + frame,FORMULA_NOTA,Schema fondamentale per sweep.
+98,17_CURVE_FRAME_TUBI_OFFSET,17_CURVE_FRAME_TUBI_OFFSET/098_Pipe_con_raggio_variabile,Pipe con raggio variabile,Tubi su curve,curva + funzione r(t),FORMULA_NOTA,Raggio controllato da funzione.
+99,17_CURVE_FRAME_TUBI_OFFSET,17_CURVE_FRAME_TUBI_OFFSET/099_Offset_surface,Offset surface,Superfici parallele,superficie + normali,DA_PARAMETRIZZARE,Richiede normali stabili.
+100,17_CURVE_FRAME_TUBI_OFFSET,17_CURVE_FRAME_TUBI_OFFSET/100_Evoluta_di_superficie,Evoluta di superficie,Geometria differenziale,differenziale,DA_APPROFONDIRE,Concetto avanzato.
+101,18_IMPLICITE_SDF_E_LEVEL_SET,18_IMPLICITE_SDF_E_LEVEL_SET/101_SDF_sfera,SDF sfera,Signed distance field,implicita,FORMULA_NOTA,Campo distanza firmata.
+102,18_IMPLICITE_SDF_E_LEVEL_SET,18_IMPLICITE_SDF_E_LEVEL_SET/102_SDF_toro,SDF toro,Signed distance field,implicita,FORMULA_NOTA,Utile per modellazione implicita.
+103,18_IMPLICITE_SDF_E_LEVEL_SET,18_IMPLICITE_SDF_E_LEVEL_SET/103_Boolean_union_SDF,Boolean union SDF,Modellazione implicita,min/max/smooth min,FORMULA_NOTA,Unioni e sottrazioni su campi.
+104,18_IMPLICITE_SDF_E_LEVEL_SET,18_IMPLICITE_SDF_E_LEVEL_SET/104_Level_set_generico,Level set generico,Superfici implicite,"F(x,y,z)=0",SCHEMA_GENERALE,Base per superfici da campo scalare.

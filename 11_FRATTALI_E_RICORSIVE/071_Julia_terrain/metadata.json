@@ -1,0 +1,10 @@
+{
+  "indice_globale": 71,
+  "categoria": "11_FRATTALI_E_RICORSIVE",
+  "cartella": "11_FRATTALI_E_RICORSIVE/071_Julia_terrain",
+  "nome": "Julia terrain",
+  "famiglia": "Frattali / campi scalari",
+  "rappresentazione": "campo + altezza",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Visualizzabile come heightfield."
+}

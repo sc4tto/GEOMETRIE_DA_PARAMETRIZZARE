@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+8
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME FORMA
+----------
+Paraboloide ellittico
+
+FAMIGLIA
+--------
+Quadriche
+
+RAPPRESENTAZIONE TARGET
+----------------------
+esplicita o parametrica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Tipo z = ax^2 + by^2.

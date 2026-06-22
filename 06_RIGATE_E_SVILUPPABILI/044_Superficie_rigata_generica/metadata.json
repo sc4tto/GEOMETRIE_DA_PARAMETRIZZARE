@@ -1,0 +1,10 @@
+{
+  "indice_globale": 44,
+  "categoria": "06_RIGATE_E_SVILUPPABILI",
+  "cartella": "06_RIGATE_E_SVILUPPABILI/044_Superficie_rigata_generica",
+  "nome": "Superficie rigata generica",
+  "famiglia": "Rigate",
+  "rappresentazione": "a(u)+v*b(u)",
+  "stato": "FORMULA_NOTA",
+  "note": "Schema base per generatrici lineari."
+}

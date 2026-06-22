@@ -1,0 +1,10 @@
+{
+  "indice_globale": 104,
+  "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+  "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/104_Level_set_generico",
+  "nome": "Level set generico",
+  "famiglia": "Superfici implicite",
+  "rappresentazione": "F(x,y,z)=0",
+  "stato": "SCHEMA_GENERALE",
+  "note": "Base per superfici da campo scalare."
+}

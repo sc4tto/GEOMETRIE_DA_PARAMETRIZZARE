@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+98
+
+CATEGORIA
+---------
+17_CURVE_FRAME_TUBI_OFFSET
+
+NOME FORMA
+----------
+Pipe con raggio variabile
+
+FAMIGLIA
+--------
+Tubi su curve
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curva + funzione r(t)
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Raggio controllato da funzione.

@@ -1,0 +1,10 @@
+{
+  "indice_globale": 50,
+  "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+  "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/050_Spirale_logaritmica",
+  "nome": "Spirale logaritmica",
+  "famiglia": "Spirali",
+  "rappresentazione": "curva + sweep",
+  "stato": "FORMULA_NOTA",
+  "note": "r = a*exp(b*t)."
+}

@@ -1,0 +1,10 @@
+{
+  "indice_globale": 79,
+  "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+  "cartella": "13_CAD_SPLINE_E_SUBDIVISION/079_Superficie_di_Bezier",
+  "nome": "Superficie di Bezier",
+  "famiglia": "CAD / superfici polinomiali",
+  "rappresentazione": "punti di controllo",
+  "stato": "FORMULA_NOTA",
+  "note": "Patch Bezier bicubica o generale."
+}

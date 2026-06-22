@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+43
+
+CATEGORIA
+---------
+05_NON_ORIENTABILI_E_PROIETTIVE
+
+NOME FORMA
+----------
+Piano proiettivo reale RP2
+
+FAMIGLIA
+--------
+Topologia proiettiva
+
+RAPPRESENTAZIONE TARGET
+----------------------
+astratta / immersione
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+ASTRATTA_NON_3D_DIRETTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Non embeddabile in R3 senza auto-intersezioni.

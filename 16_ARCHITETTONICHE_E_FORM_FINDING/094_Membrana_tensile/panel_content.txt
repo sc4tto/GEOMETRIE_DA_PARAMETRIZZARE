@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+94
+
+CATEGORIA
+---------
+16_ARCHITETTONICHE_E_FORM_FINDING
+
+NOME FORMA
+----------
+Membrana tensile
+
+FAMIGLIA
+--------
+Form finding
+
+RAPPRESENTAZIONE TARGET
+----------------------
+mesh + simulazione
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_APPROFONDIRE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Richiede vincoli e rilassamento.

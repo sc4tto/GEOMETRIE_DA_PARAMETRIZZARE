@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+36
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME
+
+NOME FORMA
+----------
+Schwarz D surface
+
+FAMIGLIA
+--------
+TPMS
+
+RAPPRESENTAZIONE TARGET
+----------------------
+implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Superficie periodica diamond.

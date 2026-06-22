@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+54
+
+CATEGORIA
+---------
+08_SFERICHE_DEFORMATE_E_ARMONICHE
+
+NOME FORMA
+----------
+Sfera armonica
+
+FAMIGLIA
+--------
+Armoniche sferiche
+
+RAPPRESENTAZIONE TARGET
+----------------------
+radiale su sfera
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+r = f(theta, phi).

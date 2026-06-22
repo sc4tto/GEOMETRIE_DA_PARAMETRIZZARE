@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+103
+
+CATEGORIA
+---------
+18_IMPLICITE_SDF_E_LEVEL_SET
+
+NOME FORMA
+----------
+Boolean union SDF
+
+FAMIGLIA
+--------
+Modellazione implicita
+
+RAPPRESENTAZIONE TARGET
+----------------------
+min/max/smooth min
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Unioni e sottrazioni su campi.

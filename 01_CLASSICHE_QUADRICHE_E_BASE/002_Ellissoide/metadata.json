@@ -1,0 +1,10 @@
+{
+  "indice_globale": 2,
+  "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+  "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/002_Ellissoide",
+  "nome": "Ellissoide",
+  "famiglia": "Quadriche",
+  "rappresentazione": "parametrica e implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Scala anisotropa della sfera."
+}

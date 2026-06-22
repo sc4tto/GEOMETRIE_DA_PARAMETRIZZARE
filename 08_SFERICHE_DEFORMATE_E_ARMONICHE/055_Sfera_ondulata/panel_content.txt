@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+55
+
+CATEGORIA
+---------
+08_SFERICHE_DEFORMATE_E_ARMONICHE
+
+NOME FORMA
+----------
+Sfera ondulata
+
+FAMIGLIA
+--------
+Deformazioni radiali
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+VARIANTE_GENERATIVA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Sfera con perturbazione sinusoidale.

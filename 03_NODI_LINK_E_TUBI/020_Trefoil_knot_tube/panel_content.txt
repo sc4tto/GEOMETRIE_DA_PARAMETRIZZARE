@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+20
+
+CATEGORIA
+---------
+03_NODI_LINK_E_TUBI
+
+NOME FORMA
+----------
+Trefoil knot tube
+
+FAMIGLIA
+--------
+Teoria dei nodi / tubo su curva
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curva + sezione
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Tubo attorno a nodo trifoglio.

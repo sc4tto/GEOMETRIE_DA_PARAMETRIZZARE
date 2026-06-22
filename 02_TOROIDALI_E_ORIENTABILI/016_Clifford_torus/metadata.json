@@ -1,0 +1,10 @@
+{
+  "indice_globale": 16,
+  "categoria": "02_TOROIDALI_E_ORIENTABILI",
+  "cartella": "02_TOROIDALI_E_ORIENTABILI/016_Clifford_torus",
+  "nome": "Clifford torus",
+  "famiglia": "Toro in S3 / proiezione",
+  "rappresentazione": "parametrica / proiezione",
+  "stato": "DA_APPROFONDIRE",
+  "note": "Naturale in S3, da proiettare in R3."
+}

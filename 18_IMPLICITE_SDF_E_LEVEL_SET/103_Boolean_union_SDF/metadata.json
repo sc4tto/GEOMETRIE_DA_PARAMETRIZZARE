@@ -1,0 +1,10 @@
+{
+  "indice_globale": 103,
+  "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+  "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/103_Boolean_union_SDF",
+  "nome": "Boolean union SDF",
+  "famiglia": "Modellazione implicita",
+  "rappresentazione": "min/max/smooth min",
+  "stato": "FORMULA_NOTA",
+  "note": "Unioni e sottrazioni su campi."
+}

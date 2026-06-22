@@ -1,0 +1,10 @@
+{
+  "indice_globale": 74,
+  "categoria": "12_ONDE_CAMPI_E_PATTERN",
+  "cartella": "12_ONDE_CAMPI_E_PATTERN/074_Interferenza_radiale",
+  "nome": "Interferenza radiale",
+  "famiglia": "Onde",
+  "rappresentazione": "z=f(x,y)",
+  "stato": "FORMULA_NOTA",
+  "note": "Somma di onde circolari."
+}

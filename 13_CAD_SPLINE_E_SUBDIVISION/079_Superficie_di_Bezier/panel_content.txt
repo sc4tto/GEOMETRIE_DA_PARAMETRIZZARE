@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+79
+
+CATEGORIA
+---------
+13_CAD_SPLINE_E_SUBDIVISION
+
+NOME FORMA
+----------
+Superficie di Bezier
+
+FAMIGLIA
+--------
+CAD / superfici polinomiali
+
+RAPPRESENTAZIONE TARGET
+----------------------
+punti di controllo
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Patch Bezier bicubica o generale.

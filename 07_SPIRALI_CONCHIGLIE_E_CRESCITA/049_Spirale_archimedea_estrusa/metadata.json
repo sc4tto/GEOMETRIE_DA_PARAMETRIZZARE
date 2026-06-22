@@ -1,0 +1,10 @@
+{
+  "indice_globale": 49,
+  "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+  "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/049_Spirale_archimedea_estrusa",
+  "nome": "Spirale archimedea estrusa",
+  "famiglia": "Spirali",
+  "rappresentazione": "curva + sweep",
+  "stato": "FORMULA_NOTA",
+  "note": "r = a + b*t."
+}

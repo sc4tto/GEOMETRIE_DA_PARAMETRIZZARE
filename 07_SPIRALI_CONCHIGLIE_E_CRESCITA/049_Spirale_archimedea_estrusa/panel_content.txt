@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+49
+
+CATEGORIA
+---------
+07_SPIRALI_CONCHIGLIE_E_CRESCITA
+
+NOME FORMA
+----------
+Spirale archimedea estrusa
+
+FAMIGLIA
+--------
+Spirali
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curva + sweep
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+r = a + b*t.

@@ -1,0 +1,10 @@
+{
+  "indice_globale": 17,
+  "categoria": "02_TOROIDALI_E_ORIENTABILI",
+  "cartella": "02_TOROIDALI_E_ORIENTABILI/017_Doppio_toro_genere_2",
+  "nome": "Doppio toro genere 2",
+  "famiglia": "Superfici orientabili di genere alto",
+  "rappresentazione": "mesh o implicita",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Non semplice come parametrizzazione globale singola."
+}

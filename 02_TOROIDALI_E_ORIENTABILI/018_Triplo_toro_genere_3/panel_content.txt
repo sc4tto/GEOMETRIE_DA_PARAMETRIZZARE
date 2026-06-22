@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+18
+
+CATEGORIA
+---------
+02_TOROIDALI_E_ORIENTABILI
+
+NOME FORMA
+----------
+Triplo toro genere 3
+
+FAMIGLIA
+--------
+Superfici orientabili di genere alto
+
+RAPPRESENTAZIONE TARGET
+----------------------
+mesh o implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Topologia con tre manici.

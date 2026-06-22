@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+80
+
+CATEGORIA
+---------
+13_CAD_SPLINE_E_SUBDIVISION
+
+NOME FORMA
+----------
+Superficie B-spline
+
+FAMIGLIA
+--------
+CAD / spline
+
+RAPPRESENTAZIONE TARGET
+----------------------
+punti di controllo + nodi
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Base per NURBS.

@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+41
+
+CATEGORIA
+---------
+05_NON_ORIENTABILI_E_PROIETTIVE
+
+NOME FORMA
+----------
+Roman surface Steiner
+
+FAMIGLIA
+--------
+Piano proiettivo reale
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica / implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Superficie di Steiner.

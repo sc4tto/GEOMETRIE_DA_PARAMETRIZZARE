@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+30
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME
+
+NOME FORMA
+----------
+Scherk prima superficie
+
+FAMIGLIA
+--------
+Superfici minime
+
+RAPPRESENTAZIONE TARGET
+----------------------
+esplicita / implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Superficie minima periodica.

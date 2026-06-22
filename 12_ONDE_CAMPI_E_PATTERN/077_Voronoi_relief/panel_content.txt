@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+77
+
+CATEGORIA
+---------
+12_ONDE_CAMPI_E_PATTERN
+
+NOME FORMA
+----------
+Voronoi relief
+
+FAMIGLIA
+--------
+Pattern computazionale
+
+RAPPRESENTAZIONE TARGET
+----------------------
+mesh / campo
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Richiede generazione Voronoi.

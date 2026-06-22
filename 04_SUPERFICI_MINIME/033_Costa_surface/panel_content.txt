@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+33
+
+CATEGORIA
+---------
+04_SUPERFICI_MINIME
+
+NOME FORMA
+----------
+Costa surface
+
+FAMIGLIA
+--------
+Superfici minime moderne
+
+RAPPRESENTAZIONE TARGET
+----------------------
+numerica / Weierstrass
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_APPROFONDIRE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Non banale per script semplice.

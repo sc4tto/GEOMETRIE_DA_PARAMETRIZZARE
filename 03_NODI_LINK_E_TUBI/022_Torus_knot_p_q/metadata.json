@@ -1,0 +1,10 @@
+{
+  "indice_globale": 22,
+  "categoria": "03_NODI_LINK_E_TUBI",
+  "cartella": "03_NODI_LINK_E_TUBI/022_Torus_knot_p_q",
+  "nome": "Torus knot p q",
+  "famiglia": "Nodi torici",
+  "rappresentazione": "curva + tubo",
+  "stato": "FORMULA_NOTA",
+  "note": "Famiglia parametrica con interi p e q."
+}

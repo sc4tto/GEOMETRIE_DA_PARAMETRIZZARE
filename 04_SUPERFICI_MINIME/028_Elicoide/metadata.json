@@ -1,0 +1,10 @@
+{
+  "indice_globale": 28,
+  "categoria": "04_SUPERFICI_MINIME",
+  "cartella": "04_SUPERFICI_MINIME/028_Elicoide",
+  "nome": "Elicoide",
+  "famiglia": "Superfici minime / rigate",
+  "rappresentazione": "parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Superficie minima rigata."
+}

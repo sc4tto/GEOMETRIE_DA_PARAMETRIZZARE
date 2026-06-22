@@ -1,0 +1,10 @@
+{
+  "indice_globale": 82,
+  "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+  "cartella": "13_CAD_SPLINE_E_SUBDIVISION/082_Coons_patch",
+  "nome": "Coons patch",
+  "famiglia": "CAD / interpolazione bordi",
+  "rappresentazione": "curve bordo",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Patch definita da quattro curve."
+}

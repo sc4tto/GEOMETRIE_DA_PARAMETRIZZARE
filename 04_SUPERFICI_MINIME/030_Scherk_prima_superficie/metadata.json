@@ -1,0 +1,10 @@
+{
+  "indice_globale": 30,
+  "categoria": "04_SUPERFICI_MINIME",
+  "cartella": "04_SUPERFICI_MINIME/030_Scherk_prima_superficie",
+  "nome": "Scherk prima superficie",
+  "famiglia": "Superfici minime",
+  "rappresentazione": "esplicita / implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Superficie minima periodica."
+}

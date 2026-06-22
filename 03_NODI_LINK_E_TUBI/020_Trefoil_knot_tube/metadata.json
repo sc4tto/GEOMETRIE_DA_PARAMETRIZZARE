@@ -1,0 +1,10 @@
+{
+  "indice_globale": 20,
+  "categoria": "03_NODI_LINK_E_TUBI",
+  "cartella": "03_NODI_LINK_E_TUBI/020_Trefoil_knot_tube",
+  "nome": "Trefoil knot tube",
+  "famiglia": "Teoria dei nodi / tubo su curva",
+  "rappresentazione": "curva + sezione",
+  "stato": "FORMULA_NOTA",
+  "note": "Tubo attorno a nodo trifoglio."
+}

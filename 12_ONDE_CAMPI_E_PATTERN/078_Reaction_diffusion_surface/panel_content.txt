@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+78
+
+CATEGORIA
+---------
+12_ONDE_CAMPI_E_PATTERN
+
+NOME FORMA
+----------
+Reaction diffusion surface
+
+FAMIGLIA
+--------
+Pattern dinamici
+
+RAPPRESENTAZIONE TARGET
+----------------------
+simulazione / campo
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_APPROFONDIRE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Non e' formula statica semplice.

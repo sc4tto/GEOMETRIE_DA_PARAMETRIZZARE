@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+19
+
+CATEGORIA
+---------
+02_TOROIDALI_E_ORIENTABILI
+
+NOME FORMA
+----------
+Handlebody parametrico
+
+FAMIGLIA
+--------
+Topologia / solidi con manici
+
+RAPPRESENTAZIONE TARGET
+----------------------
+mesh / booleana / implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Piu' naturale come solido o mesh.

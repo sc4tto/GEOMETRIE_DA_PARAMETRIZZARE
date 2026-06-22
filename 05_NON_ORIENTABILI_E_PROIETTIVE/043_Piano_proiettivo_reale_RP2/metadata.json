@@ -1,0 +1,10 @@
+{
+  "indice_globale": 43,
+  "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+  "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/043_Piano_proiettivo_reale_RP2",
+  "nome": "Piano proiettivo reale RP2",
+  "famiglia": "Topologia proiettiva",
+  "rappresentazione": "astratta / immersione",
+  "stato": "ASTRATTA_NON_3D_DIRETTA",
+  "note": "Non embeddabile in R3 senza auto-intersezioni."
+}

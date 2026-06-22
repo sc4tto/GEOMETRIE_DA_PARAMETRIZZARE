@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+47
+
+CATEGORIA
+---------
+06_RIGATE_E_SVILUPPABILI
+
+NOME FORMA
+----------
+Developable da curva spaziale
+
+FAMIGLIA
+--------
+Sviluppabili
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curva + frame
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Dipende dalla curva guida.

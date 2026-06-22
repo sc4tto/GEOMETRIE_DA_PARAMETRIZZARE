@@ -1,0 +1,10 @@
+{
+  "indice_globale": 37,
+  "categoria": "04_SUPERFICI_MINIME",
+  "cartella": "04_SUPERFICI_MINIME/037_Henneberg_surface",
+  "nome": "Henneberg surface",
+  "famiglia": "Superfici minime non orientabili",
+  "rappresentazione": "parametrica",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Da verificare formula e dominio."
+}

@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+13
+
+CATEGORIA
+---------
+02_TOROIDALI_E_ORIENTABILI
+
+NOME FORMA
+----------
+Toro ellittico
+
+FAMIGLIA
+--------
+Toro deformato
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Sezione ellittica.

@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+59
+
+CATEGORIA
+---------
+09_SUPERQUADRICHE_E_SUPERFORMULA
+
+NOME FORMA
+----------
+Supercilindro
+
+FAMIGLIA
+--------
+Superquadriche
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Sezioni superellittiche.

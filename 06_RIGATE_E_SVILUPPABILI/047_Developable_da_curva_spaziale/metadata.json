@@ -1,0 +1,10 @@
+{
+  "indice_globale": 47,
+  "categoria": "06_RIGATE_E_SVILUPPABILI",
+  "cartella": "06_RIGATE_E_SVILUPPABILI/047_Developable_da_curva_spaziale",
+  "nome": "Developable da curva spaziale",
+  "famiglia": "Sviluppabili",
+  "rappresentazione": "curva + frame",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Dipende dalla curva guida."
+}

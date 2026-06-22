@@ -1,0 +1,10 @@
+{
+  "indice_globale": 34,
+  "categoria": "04_SUPERFICI_MINIME",
+  "cartella": "04_SUPERFICI_MINIME/034_Gyroid",
+  "nome": "Gyroid",
+  "famiglia": "Superfici minime periodiche TPMS",
+  "rappresentazione": "implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Approssimazione implicita trigonometrica."
+}

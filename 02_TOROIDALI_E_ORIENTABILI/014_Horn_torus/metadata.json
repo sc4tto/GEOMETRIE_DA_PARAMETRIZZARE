@@ -1,0 +1,10 @@
+{
+  "indice_globale": 14,
+  "categoria": "02_TOROIDALI_E_ORIENTABILI",
+  "cartella": "02_TOROIDALI_E_ORIENTABILI/014_Horn_torus",
+  "nome": "Horn torus",
+  "famiglia": "Toro limite",
+  "rappresentazione": "parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Raggio maggiore uguale al minore."
+}

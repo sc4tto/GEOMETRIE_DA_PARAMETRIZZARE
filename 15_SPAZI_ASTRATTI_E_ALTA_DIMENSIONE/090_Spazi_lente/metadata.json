@@ -1,0 +1,10 @@
+{
+  "indice_globale": 90,
+  "categoria": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE",
+  "cartella": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/090_Spazi_lente",
+  "nome": "Spazi lente",
+  "famiglia": "Topologia 3D",
+  "rappresentazione": "quoziente",
+  "stato": "ASTRATTA_NON_R3",
+  "note": "Non direttamente superficie R3."
+}

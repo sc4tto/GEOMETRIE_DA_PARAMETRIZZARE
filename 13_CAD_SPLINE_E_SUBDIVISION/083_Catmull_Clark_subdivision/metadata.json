@@ -1,0 +1,10 @@
+{
+  "indice_globale": 83,
+  "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+  "cartella": "13_CAD_SPLINE_E_SUBDIVISION/083_Catmull_Clark_subdivision",
+  "nome": "Catmull Clark subdivision",
+  "famiglia": "Subdivision surfaces",
+  "rappresentazione": "mesh iterativa",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Algoritmo iterativo."
+}

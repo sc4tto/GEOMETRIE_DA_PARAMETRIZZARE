@@ -1,0 +1,10 @@
+{
+  "indice_globale": 98,
+  "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+  "cartella": "17_CURVE_FRAME_TUBI_OFFSET/098_Pipe_con_raggio_variabile",
+  "nome": "Pipe con raggio variabile",
+  "famiglia": "Tubi su curve",
+  "rappresentazione": "curva + funzione r(t)",
+  "stato": "FORMULA_NOTA",
+  "note": "Raggio controllato da funzione."
+}

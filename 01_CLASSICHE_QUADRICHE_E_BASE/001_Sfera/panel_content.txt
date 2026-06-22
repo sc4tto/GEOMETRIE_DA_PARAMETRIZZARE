@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+1
+
+CATEGORIA
+---------
+01_CLASSICHE_QUADRICHE_E_BASE
+
+NOME FORMA
+----------
+Sfera
+
+FAMIGLIA
+--------
+Quadriche / superfici classiche
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica e implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Base per deformazioni radiali.

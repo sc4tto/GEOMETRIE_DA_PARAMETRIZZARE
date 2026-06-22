@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+104
+
+CATEGORIA
+---------
+18_IMPLICITE_SDF_E_LEVEL_SET
+
+NOME FORMA
+----------
+Level set generico
+
+FAMIGLIA
+--------
+Superfici implicite
+
+RAPPRESENTAZIONE TARGET
+----------------------
+F(x,y,z)=0
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+SCHEMA_GENERALE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Base per superfici da campo scalare.

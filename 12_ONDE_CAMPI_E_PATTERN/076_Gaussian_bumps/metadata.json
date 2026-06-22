@@ -1,0 +1,10 @@
+{
+  "indice_globale": 76,
+  "categoria": "12_ONDE_CAMPI_E_PATTERN",
+  "cartella": "12_ONDE_CAMPI_E_PATTERN/076_Gaussian_bumps",
+  "nome": "Gaussian bumps",
+  "famiglia": "Campi scalari",
+  "rappresentazione": "z=f(x,y)",
+  "stato": "FORMULA_NOTA",
+  "note": "Somma di gaussiane."
+}

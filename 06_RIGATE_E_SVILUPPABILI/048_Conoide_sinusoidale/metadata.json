@@ -1,0 +1,10 @@
+{
+  "indice_globale": 48,
+  "categoria": "06_RIGATE_E_SVILUPPABILI",
+  "cartella": "06_RIGATE_E_SVILUPPABILI/048_Conoide_sinusoidale",
+  "nome": "Conoide sinusoidale",
+  "famiglia": "Rigate generative",
+  "rappresentazione": "parametrica",
+  "stato": "VARIANTE_GENERATIVA",
+  "note": "Utile per architettura e pattern."
+}

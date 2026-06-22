@@ -1,0 +1,10 @@
+{
+  "indice_globale": 75,
+  "categoria": "12_ONDE_CAMPI_E_PATTERN",
+  "cartella": "12_ONDE_CAMPI_E_PATTERN/075_Superficie_di_Bessel",
+  "nome": "Superficie di Bessel",
+  "famiglia": "Funzioni speciali",
+  "rappresentazione": "z=f(r)",
+  "stato": "FORMULA_NOTA",
+  "note": "Richiede funzione di Bessel."
+}

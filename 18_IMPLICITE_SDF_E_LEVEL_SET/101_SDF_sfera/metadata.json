@@ -1,0 +1,10 @@
+{
+  "indice_globale": 101,
+  "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+  "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/101_SDF_sfera",
+  "nome": "SDF sfera",
+  "famiglia": "Signed distance field",
+  "rappresentazione": "implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Campo distanza firmata."
+}

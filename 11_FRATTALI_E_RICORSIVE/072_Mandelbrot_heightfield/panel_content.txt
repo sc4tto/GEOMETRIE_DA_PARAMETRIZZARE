@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+72
+
+CATEGORIA
+---------
+11_FRATTALI_E_RICORSIVE
+
+NOME FORMA
+----------
+Mandelbrot heightfield
+
+FAMIGLIA
+--------
+Frattali / campi scalari
+
+RAPPRESENTAZIONE TARGET
+----------------------
+campo + altezza
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Non e' superficie classica liscia.

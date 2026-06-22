@@ -1,0 +1,10 @@
+{
+  "indice_globale": 60,
+  "categoria": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+  "cartella": "09_SUPERQUADRICHE_E_SUPERFORMULA/060_Supertoroide",
+  "nome": "Supertoroide",
+  "famiglia": "Superquadriche toroidali",
+  "rappresentazione": "parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Toro con esponenti superellittici."
+}

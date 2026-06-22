@@ -1,0 +1,10 @@
+{
+  "indice_globale": 72,
+  "categoria": "11_FRATTALI_E_RICORSIVE",
+  "cartella": "11_FRATTALI_E_RICORSIVE/072_Mandelbrot_heightfield",
+  "nome": "Mandelbrot heightfield",
+  "famiglia": "Frattali / campi scalari",
+  "rappresentazione": "campo + altezza",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Non e' superficie classica liscia."
+}

@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+24
+
+CATEGORIA
+---------
+03_NODI_LINK_E_TUBI
+
+NOME FORMA
+----------
+Hopf link
+
+FAMIGLIA
+--------
+Link
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curve + tubi
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Due circonferenze concatenate.

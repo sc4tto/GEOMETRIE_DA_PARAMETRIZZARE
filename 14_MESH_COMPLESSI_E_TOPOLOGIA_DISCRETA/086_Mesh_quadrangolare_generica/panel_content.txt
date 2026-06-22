@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+86
+
+CATEGORIA
+---------
+14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA
+
+NOME FORMA
+----------
+Mesh quadrangolare generica
+
+FAMIGLIA
+--------
+Mesh
+
+RAPPRESENTAZIONE TARGET
+----------------------
+V E F
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMATO_DATI
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Utile per SubD e CAD organico.

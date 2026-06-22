@@ -1,0 +1,10 @@
+{
+  "indice_globale": 77,
+  "categoria": "12_ONDE_CAMPI_E_PATTERN",
+  "cartella": "12_ONDE_CAMPI_E_PATTERN/077_Voronoi_relief",
+  "nome": "Voronoi relief",
+  "famiglia": "Pattern computazionale",
+  "rappresentazione": "mesh / campo",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Richiede generazione Voronoi."
+}

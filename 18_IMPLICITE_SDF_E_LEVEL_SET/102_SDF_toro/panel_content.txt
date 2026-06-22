@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+102
+
+CATEGORIA
+---------
+18_IMPLICITE_SDF_E_LEVEL_SET
+
+NOME FORMA
+----------
+SDF toro
+
+FAMIGLIA
+--------
+Signed distance field
+
+RAPPRESENTAZIONE TARGET
+----------------------
+implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Utile per modellazione implicita.

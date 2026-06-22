@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+84
+
+CATEGORIA
+---------
+14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA
+
+NOME FORMA
+----------
+Complesso simpliciale
+
+FAMIGLIA
+--------
+Topologia discreta
+
+RAPPRESENTAZIONE TARGET
+----------------------
+vertici spigoli facce
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+ASTRATTA_DISCRETA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Struttura combinatoria.

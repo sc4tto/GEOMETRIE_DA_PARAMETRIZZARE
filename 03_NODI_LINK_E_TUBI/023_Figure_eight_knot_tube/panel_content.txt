@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+23
+
+CATEGORIA
+---------
+03_NODI_LINK_E_TUBI
+
+NOME FORMA
+----------
+Figure eight knot tube
+
+FAMIGLIA
+--------
+Teoria dei nodi
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curva + tubo
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Nodo 4_1, non torico.

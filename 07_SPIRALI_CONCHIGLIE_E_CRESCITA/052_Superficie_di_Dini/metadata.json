@@ -1,0 +1,10 @@
+{
+  "indice_globale": 52,
+  "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+  "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/052_Superficie_di_Dini",
+  "nome": "Superficie di Dini",
+  "famiglia": "Superfici a curvatura negativa",
+  "rappresentazione": "parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Superficie elicoidale con crescita logaritmica."
+}

@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+42
+
+CATEGORIA
+---------
+05_NON_ORIENTABILI_E_PROIETTIVE
+
+NOME FORMA
+----------
+Boy surface
+
+FAMIGLIA
+--------
+Piano proiettivo reale
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica complessa
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_APPROFONDIRE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Immersione senza bordo; formula non elementare.

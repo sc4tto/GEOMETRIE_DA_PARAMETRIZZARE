@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+63
+
+CATEGORIA
+---------
+10_ALGEBRICHE_SINGOLARI_E_IMPLICITE
+
+NOME FORMA
+----------
+Whitney umbrella
+
+FAMIGLIA
+--------
+Singolarita'
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica / implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Pinch point.

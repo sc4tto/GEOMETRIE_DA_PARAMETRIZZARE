@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+76
+
+CATEGORIA
+---------
+12_ONDE_CAMPI_E_PATTERN
+
+NOME FORMA
+----------
+Gaussian bumps
+
+FAMIGLIA
+--------
+Campi scalari
+
+RAPPRESENTAZIONE TARGET
+----------------------
+z=f(x,y)
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Somma di gaussiane.

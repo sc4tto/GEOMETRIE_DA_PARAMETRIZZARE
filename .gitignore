@@ -1,0 +1,9 @@
+﻿Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.autosave
+~$*
+.vscode/
+__pycache__/
+*.pyc

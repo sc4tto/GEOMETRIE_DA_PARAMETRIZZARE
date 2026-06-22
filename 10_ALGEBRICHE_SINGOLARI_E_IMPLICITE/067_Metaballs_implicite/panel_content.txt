@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+67
+
+CATEGORIA
+---------
+10_ALGEBRICHE_SINGOLARI_E_IMPLICITE
+
+NOME FORMA
+----------
+Metaballs implicite
+
+FAMIGLIA
+--------
+Level set / SDF
+
+RAPPRESENTAZIONE TARGET
+----------------------
+implicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Somma di campi scalari.

@@ -1,0 +1,10 @@
+{
+  "indice_globale": 102,
+  "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+  "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/102_SDF_toro",
+  "nome": "SDF toro",
+  "famiglia": "Signed distance field",
+  "rappresentazione": "implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Utile per modellazione implicita."
+}

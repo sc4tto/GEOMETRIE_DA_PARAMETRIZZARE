@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+95
+
+CATEGORIA
+---------
+16_ARCHITETTONICHE_E_FORM_FINDING
+
+NOME FORMA
+----------
+Cupola geodetica
+
+FAMIGLIA
+--------
+Strutture triangolate
+
+RAPPRESENTAZIONE TARGET
+----------------------
+mesh
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Suddivisione della sfera.

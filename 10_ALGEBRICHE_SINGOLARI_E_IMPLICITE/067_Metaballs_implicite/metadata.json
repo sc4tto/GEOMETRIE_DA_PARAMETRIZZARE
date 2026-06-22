@@ -1,0 +1,10 @@
+{
+  "indice_globale": 67,
+  "categoria": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+  "cartella": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/067_Metaballs_implicite",
+  "nome": "Metaballs implicite",
+  "famiglia": "Level set / SDF",
+  "rappresentazione": "implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Somma di campi scalari."
+}

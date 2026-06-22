@@ -1,0 +1,10 @@
+{
+  "indice_globale": 55,
+  "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+  "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/055_Sfera_ondulata",
+  "nome": "Sfera ondulata",
+  "famiglia": "Deformazioni radiali",
+  "rappresentazione": "parametrica",
+  "stato": "VARIANTE_GENERATIVA",
+  "note": "Sfera con perturbazione sinusoidale."
+}

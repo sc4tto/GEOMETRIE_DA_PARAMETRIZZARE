@@ -1,0 +1,10 @@
+{
+  "indice_globale": 80,
+  "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+  "cartella": "13_CAD_SPLINE_E_SUBDIVISION/080_Superficie_B_spline",
+  "nome": "Superficie B-spline",
+  "famiglia": "CAD / spline",
+  "rappresentazione": "punti di controllo + nodi",
+  "stato": "FORMULA_NOTA",
+  "note": "Base per NURBS."
+}

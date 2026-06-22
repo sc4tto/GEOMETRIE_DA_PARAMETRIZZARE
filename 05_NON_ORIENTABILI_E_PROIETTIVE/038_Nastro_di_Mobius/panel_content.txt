@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+38
+
+CATEGORIA
+---------
+05_NON_ORIENTABILI_E_PROIETTIVE
+
+NOME FORMA
+----------
+Nastro di Mobius
+
+FAMIGLIA
+--------
+Non orientabili con bordo
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Una sola faccia e un solo bordo.

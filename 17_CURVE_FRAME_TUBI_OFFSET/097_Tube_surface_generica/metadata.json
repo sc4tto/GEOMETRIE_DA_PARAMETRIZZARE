@@ -1,0 +1,10 @@
+{
+  "indice_globale": 97,
+  "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+  "cartella": "17_CURVE_FRAME_TUBI_OFFSET/097_Tube_surface_generica",
+  "nome": "Tube surface generica",
+  "famiglia": "Tubi su curve",
+  "rappresentazione": "curva + frame",
+  "stato": "FORMULA_NOTA",
+  "note": "Schema fondamentale per sweep."
+}

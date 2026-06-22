@@ -1,0 +1,10 @@
+{
+  "indice_globale": 70,
+  "categoria": "11_FRATTALI_E_RICORSIVE",
+  "cartella": "11_FRATTALI_E_RICORSIVE/070_Koch_surface",
+  "nome": "Koch surface",
+  "famiglia": "Frattali",
+  "rappresentazione": "ricorsiva",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Richiede algoritmo iterativo."
+}

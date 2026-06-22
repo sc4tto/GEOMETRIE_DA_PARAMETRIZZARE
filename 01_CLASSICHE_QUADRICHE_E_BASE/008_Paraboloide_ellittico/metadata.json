@@ -1,0 +1,10 @@
+{
+  "indice_globale": 8,
+  "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+  "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/008_Paraboloide_ellittico",
+  "nome": "Paraboloide ellittico",
+  "famiglia": "Quadriche",
+  "rappresentazione": "esplicita o parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Tipo z = ax^2 + by^2."
+}

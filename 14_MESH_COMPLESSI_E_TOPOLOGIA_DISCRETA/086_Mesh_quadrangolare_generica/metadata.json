@@ -1,0 +1,10 @@
+{
+  "indice_globale": 86,
+  "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+  "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/086_Mesh_quadrangolare_generica",
+  "nome": "Mesh quadrangolare generica",
+  "famiglia": "Mesh",
+  "rappresentazione": "V E F",
+  "stato": "FORMATO_DATI",
+  "note": "Utile per SubD e CAD organico."
+}

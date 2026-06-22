@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+75
+
+CATEGORIA
+---------
+12_ONDE_CAMPI_E_PATTERN
+
+NOME FORMA
+----------
+Superficie di Bessel
+
+FAMIGLIA
+--------
+Funzioni speciali
+
+RAPPRESENTAZIONE TARGET
+----------------------
+z=f(r)
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Richiede funzione di Bessel.

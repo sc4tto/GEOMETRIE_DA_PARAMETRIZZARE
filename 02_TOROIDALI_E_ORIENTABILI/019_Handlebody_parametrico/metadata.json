@@ -1,0 +1,10 @@
+{
+  "indice_globale": 19,
+  "categoria": "02_TOROIDALI_E_ORIENTABILI",
+  "cartella": "02_TOROIDALI_E_ORIENTABILI/019_Handlebody_parametrico",
+  "nome": "Handlebody parametrico",
+  "famiglia": "Topologia / solidi con manici",
+  "rappresentazione": "mesh / booleana / implicita",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Piu' naturale come solido o mesh."
+}

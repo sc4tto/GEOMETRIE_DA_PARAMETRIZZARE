@@ -1,0 +1,10 @@
+{
+  "indice_globale": 15,
+  "categoria": "02_TOROIDALI_E_ORIENTABILI",
+  "cartella": "02_TOROIDALI_E_ORIENTABILI/015_Spindle_torus",
+  "nome": "Spindle torus",
+  "famiglia": "Toro auto-intersecante",
+  "rappresentazione": "parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "Raggio minore maggiore del raggio maggiore."
+}

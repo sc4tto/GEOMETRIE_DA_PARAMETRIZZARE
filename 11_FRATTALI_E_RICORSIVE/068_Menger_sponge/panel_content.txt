@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+68
+
+CATEGORIA
+---------
+11_FRATTALI_E_RICORSIVE
+
+NOME FORMA
+----------
+Menger sponge
+
+FAMIGLIA
+--------
+Frattali 3D
+
+RAPPRESENTAZIONE TARGET
+----------------------
+ricorsiva / mesh
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Non superficie parametrica semplice.

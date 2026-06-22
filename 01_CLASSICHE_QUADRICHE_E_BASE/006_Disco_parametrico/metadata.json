@@ -1,0 +1,10 @@
+{
+  "indice_globale": 6,
+  "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+  "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/006_Disco_parametrico",
+  "nome": "Disco parametrico",
+  "famiglia": "Superfici base",
+  "rappresentazione": "parametrica polare",
+  "stato": "FORMULA_NOTA",
+  "note": "Superficie con bordo."
+}

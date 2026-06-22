@@ -1,0 +1,10 @@
+{
+  "indice_globale": 1,
+  "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+  "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/001_Sfera",
+  "nome": "Sfera",
+  "famiglia": "Quadriche / superfici classiche",
+  "rappresentazione": "parametrica e implicita",
+  "stato": "FORMULA_NOTA",
+  "note": "Base per deformazioni radiali."
+}

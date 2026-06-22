@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+16
+
+CATEGORIA
+---------
+02_TOROIDALI_E_ORIENTABILI
+
+NOME FORMA
+----------
+Clifford torus
+
+FAMIGLIA
+--------
+Toro in S3 / proiezione
+
+RAPPRESENTAZIONE TARGET
+----------------------
+parametrica / proiezione
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_APPROFONDIRE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Naturale in S3, da proiettare in R3.

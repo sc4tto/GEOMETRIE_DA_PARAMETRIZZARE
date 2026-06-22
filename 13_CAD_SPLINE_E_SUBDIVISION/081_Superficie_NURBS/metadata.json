@@ -1,0 +1,10 @@
+{
+  "indice_globale": 81,
+  "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+  "cartella": "13_CAD_SPLINE_E_SUBDIVISION/081_Superficie_NURBS",
+  "nome": "Superficie NURBS",
+  "famiglia": "CAD",
+  "rappresentazione": "punti pesati + nodi",
+  "stato": "DA_APPROFONDIRE",
+  "note": "Richiede pesi e knot vector."
+}

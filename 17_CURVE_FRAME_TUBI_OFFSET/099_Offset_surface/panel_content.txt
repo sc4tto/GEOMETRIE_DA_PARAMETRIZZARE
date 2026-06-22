@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+99
+
+CATEGORIA
+---------
+17_CURVE_FRAME_TUBI_OFFSET
+
+NOME FORMA
+----------
+Offset surface
+
+FAMIGLIA
+--------
+Superfici parallele
+
+RAPPRESENTAZIONE TARGET
+----------------------
+superficie + normali
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Richiede normali stabili.

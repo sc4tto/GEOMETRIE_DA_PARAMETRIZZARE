@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+53
+
+CATEGORIA
+---------
+07_SPIRALI_CONCHIGLIE_E_CRESCITA
+
+NOME FORMA
+----------
+Elicospirale tubolare
+
+FAMIGLIA
+--------
+Curve spaziali + tubi
+
+RAPPRESENTAZIONE TARGET
+----------------------
+curva + tubo
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Elica con raggio variabile.

@@ -1,0 +1,10 @@
+{
+  "indice_globale": 73,
+  "categoria": "12_ONDE_CAMPI_E_PATTERN",
+  "cartella": "12_ONDE_CAMPI_E_PATTERN/073_Griglia_sinusoidale",
+  "nome": "Griglia sinusoidale",
+  "famiglia": "Campi scalari",
+  "rappresentazione": "z=f(x,y)",
+  "stato": "FORMULA_NOTA",
+  "note": "Heightfield."
+}

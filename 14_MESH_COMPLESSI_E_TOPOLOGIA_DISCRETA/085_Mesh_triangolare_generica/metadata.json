@@ -1,0 +1,10 @@
+{
+  "indice_globale": 85,
+  "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+  "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/085_Mesh_triangolare_generica",
+  "nome": "Mesh triangolare generica",
+  "famiglia": "Mesh",
+  "rappresentazione": "V E F",
+  "stato": "FORMATO_DATI",
+  "note": "Richiede vertici e facce."
+}

@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+62
+
+CATEGORIA
+---------
+09_SUPERQUADRICHE_E_SUPERFORMULA
+
+NOME FORMA
+----------
+Superformula 3D
+
+FAMIGLIA
+--------
+Gielis / forme organiche
+
+RAPPRESENTAZIONE TARGET
+----------------------
+sferica
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_PARAMETRIZZARE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Estensione 3D tramite due superformule.

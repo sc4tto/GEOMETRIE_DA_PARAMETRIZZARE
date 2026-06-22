@@ -1,0 +1,10 @@
+{
+  "indice_globale": 69,
+  "categoria": "11_FRATTALI_E_RICORSIVE",
+  "cartella": "11_FRATTALI_E_RICORSIVE/069_Sierpinski_tetrahedron",
+  "nome": "Sierpinski tetrahedron",
+  "famiglia": "Frattali 3D",
+  "rappresentazione": "ricorsiva / mesh",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Costruzione iterativa."
+}

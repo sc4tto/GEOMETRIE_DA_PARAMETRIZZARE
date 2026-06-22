@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+64
+
+CATEGORIA
+---------
+10_ALGEBRICHE_SINGOLARI_E_IMPLICITE
+
+NOME FORMA
+----------
+Monkey saddle
+
+FAMIGLIA
+--------
+Superfici algebriche
+
+RAPPRESENTAZIONE TARGET
+----------------------
+esplicita
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+FORMULA_NOTA
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Sella con tre valli.

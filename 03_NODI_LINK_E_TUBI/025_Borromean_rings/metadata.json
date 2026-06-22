@@ -1,0 +1,10 @@
+{
+  "indice_globale": 25,
+  "categoria": "03_NODI_LINK_E_TUBI",
+  "cartella": "03_NODI_LINK_E_TUBI/025_Borromean_rings",
+  "nome": "Borromean rings",
+  "famiglia": "Link",
+  "rappresentazione": "curve + tubi",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Tre anelli inseparabili globalmente."
+}

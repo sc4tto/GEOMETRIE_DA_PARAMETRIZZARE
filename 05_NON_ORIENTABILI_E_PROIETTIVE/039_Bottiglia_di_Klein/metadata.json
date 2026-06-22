@@ -1,0 +1,10 @@
+{
+  "indice_globale": 39,
+  "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+  "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/039_Bottiglia_di_Klein",
+  "nome": "Bottiglia di Klein",
+  "famiglia": "Non orientabili chiuse",
+  "rappresentazione": "immersione parametrica",
+  "stato": "FORMULA_NOTA",
+  "note": "In R3 si auto-interseca."
+}

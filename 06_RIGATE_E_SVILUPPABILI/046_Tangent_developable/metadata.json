@@ -1,0 +1,10 @@
+{
+  "indice_globale": 46,
+  "categoria": "06_RIGATE_E_SVILUPPABILI",
+  "cartella": "06_RIGATE_E_SVILUPPABILI/046_Tangent_developable",
+  "nome": "Tangent developable",
+  "famiglia": "Sviluppabili",
+  "rappresentazione": "curva + tangente",
+  "stato": "FORMULA_NOTA",
+  "note": "Generata dalle tangenti di una curva."
+}

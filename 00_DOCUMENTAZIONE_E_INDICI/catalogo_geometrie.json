@@ -1,0 +1,1042 @@
+[
+  {
+    "indice_globale": 1,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/001_Sfera",
+    "nome": "Sfera",
+    "famiglia": "Quadriche / superfici classiche",
+    "rappresentazione": "parametrica e implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Base per deformazioni radiali."
+  },
+  {
+    "indice_globale": 2,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/002_Ellissoide",
+    "nome": "Ellissoide",
+    "famiglia": "Quadriche",
+    "rappresentazione": "parametrica e implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Scala anisotropa della sfera."
+  },
+  {
+    "indice_globale": 3,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/003_Cilindro",
+    "nome": "Cilindro",
+    "famiglia": "Quadriche / rigate",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie rigata e sviluppabile."
+  },
+  {
+    "indice_globale": 4,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/004_Cono",
+    "nome": "Cono",
+    "famiglia": "Quadriche / rigate",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie rigata e sviluppabile."
+  },
+  {
+    "indice_globale": 5,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/005_Piano_parametrico",
+    "nome": "Piano parametrico",
+    "famiglia": "Superfici base",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Dominio rettangolare o libero."
+  },
+  {
+    "indice_globale": 6,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/006_Disco_parametrico",
+    "nome": "Disco parametrico",
+    "famiglia": "Superfici base",
+    "rappresentazione": "parametrica polare",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie con bordo."
+  },
+  {
+    "indice_globale": 7,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/007_Annulus_parametrico",
+    "nome": "Annulus parametrico",
+    "famiglia": "Superfici base",
+    "rappresentazione": "parametrica polare",
+    "stato": "FORMULA_NOTA",
+    "note": "Anello piano."
+  },
+  {
+    "indice_globale": 8,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/008_Paraboloide_ellittico",
+    "nome": "Paraboloide ellittico",
+    "famiglia": "Quadriche",
+    "rappresentazione": "esplicita o parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Tipo z = ax^2 + by^2."
+  },
+  {
+    "indice_globale": 9,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/009_Paraboloide_iperbolico",
+    "nome": "Paraboloide iperbolico",
+    "famiglia": "Quadriche / rigate",
+    "rappresentazione": "esplicita o parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Sella classica."
+  },
+  {
+    "indice_globale": 10,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/010_Iperboloide_a_una_falda",
+    "nome": "Iperboloide a una falda",
+    "famiglia": "Quadriche / rigate",
+    "rappresentazione": "parametrica e implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie rigata."
+  },
+  {
+    "indice_globale": 11,
+    "categoria": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "cartella": "01_CLASSICHE_QUADRICHE_E_BASE/011_Iperboloide_a_due_falde",
+    "nome": "Iperboloide a due falde",
+    "famiglia": "Quadriche",
+    "rappresentazione": "parametrica e implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Due componenti separate."
+  },
+  {
+    "indice_globale": 12,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/012_Toro_standard",
+    "nome": "Toro standard",
+    "famiglia": "Superfici orientabili / genere 1",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Toro classico."
+  },
+  {
+    "indice_globale": 13,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/013_Toro_ellittico",
+    "nome": "Toro ellittico",
+    "famiglia": "Toro deformato",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Sezione ellittica."
+  },
+  {
+    "indice_globale": 14,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/014_Horn_torus",
+    "nome": "Horn torus",
+    "famiglia": "Toro limite",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Raggio maggiore uguale al minore."
+  },
+  {
+    "indice_globale": 15,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/015_Spindle_torus",
+    "nome": "Spindle torus",
+    "famiglia": "Toro auto-intersecante",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Raggio minore maggiore del raggio maggiore."
+  },
+  {
+    "indice_globale": 16,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/016_Clifford_torus",
+    "nome": "Clifford torus",
+    "famiglia": "Toro in S3 / proiezione",
+    "rappresentazione": "parametrica / proiezione",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Naturale in S3, da proiettare in R3."
+  },
+  {
+    "indice_globale": 17,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/017_Doppio_toro_genere_2",
+    "nome": "Doppio toro genere 2",
+    "famiglia": "Superfici orientabili di genere alto",
+    "rappresentazione": "mesh o implicita",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Non semplice come parametrizzazione globale singola."
+  },
+  {
+    "indice_globale": 18,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/018_Triplo_toro_genere_3",
+    "nome": "Triplo toro genere 3",
+    "famiglia": "Superfici orientabili di genere alto",
+    "rappresentazione": "mesh o implicita",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Topologia con tre manici."
+  },
+  {
+    "indice_globale": 19,
+    "categoria": "02_TOROIDALI_E_ORIENTABILI",
+    "cartella": "02_TOROIDALI_E_ORIENTABILI/019_Handlebody_parametrico",
+    "nome": "Handlebody parametrico",
+    "famiglia": "Topologia / solidi con manici",
+    "rappresentazione": "mesh / booleana / implicita",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Piu' naturale come solido o mesh."
+  },
+  {
+    "indice_globale": 20,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/020_Trefoil_knot_tube",
+    "nome": "Trefoil knot tube",
+    "famiglia": "Teoria dei nodi / tubo su curva",
+    "rappresentazione": "curva + sezione",
+    "stato": "FORMULA_NOTA",
+    "note": "Tubo attorno a nodo trifoglio."
+  },
+  {
+    "indice_globale": 21,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/021_Cinquefoil_knot_tube",
+    "nome": "Cinquefoil knot tube",
+    "famiglia": "Teoria dei nodi / nodo torico",
+    "rappresentazione": "curva + sezione",
+    "stato": "FORMULA_NOTA",
+    "note": "Nodo torico 5,2 o simile."
+  },
+  {
+    "indice_globale": 22,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/022_Torus_knot_p_q",
+    "nome": "Torus knot p q",
+    "famiglia": "Nodi torici",
+    "rappresentazione": "curva + tubo",
+    "stato": "FORMULA_NOTA",
+    "note": "Famiglia parametrica con interi p e q."
+  },
+  {
+    "indice_globale": 23,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/023_Figure_eight_knot_tube",
+    "nome": "Figure eight knot tube",
+    "famiglia": "Teoria dei nodi",
+    "rappresentazione": "curva + tubo",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Nodo 4_1, non torico."
+  },
+  {
+    "indice_globale": 24,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/024_Hopf_link",
+    "nome": "Hopf link",
+    "famiglia": "Link",
+    "rappresentazione": "curve + tubi",
+    "stato": "FORMULA_NOTA",
+    "note": "Due circonferenze concatenate."
+  },
+  {
+    "indice_globale": 25,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/025_Borromean_rings",
+    "nome": "Borromean rings",
+    "famiglia": "Link",
+    "rappresentazione": "curve + tubi",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Tre anelli inseparabili globalmente."
+  },
+  {
+    "indice_globale": 26,
+    "categoria": "03_NODI_LINK_E_TUBI",
+    "cartella": "03_NODI_LINK_E_TUBI/026_Lissajous_knot_tube",
+    "nome": "Lissajous knot tube",
+    "famiglia": "Curve armoniche / nodi",
+    "rappresentazione": "curva + tubo",
+    "stato": "FORMULA_NOTA",
+    "note": "Curve sinusoidali 3D."
+  },
+  {
+    "indice_globale": 27,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/027_Catenoide",
+    "nome": "Catenoide",
+    "famiglia": "Superfici minime",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie minima classica."
+  },
+  {
+    "indice_globale": 28,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/028_Elicoide",
+    "nome": "Elicoide",
+    "famiglia": "Superfici minime / rigate",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie minima rigata."
+  },
+  {
+    "indice_globale": 29,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/029_Enneper",
+    "nome": "Enneper",
+    "famiglia": "Superfici minime",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Auto-intersecante."
+  },
+  {
+    "indice_globale": 30,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/030_Scherk_prima_superficie",
+    "nome": "Scherk prima superficie",
+    "famiglia": "Superfici minime",
+    "rappresentazione": "esplicita / implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie minima periodica."
+  },
+  {
+    "indice_globale": 31,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/031_Scherk_seconda_superficie",
+    "nome": "Scherk seconda superficie",
+    "famiglia": "Superfici minime",
+    "rappresentazione": "parametrica / implicita",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Variante periodica."
+  },
+  {
+    "indice_globale": 32,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/032_Riemann_minimal_surface",
+    "nome": "Riemann minimal surface",
+    "famiglia": "Superfici minime",
+    "rappresentazione": "complessa / numerica",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Richiede formule specializzate."
+  },
+  {
+    "indice_globale": 33,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/033_Costa_surface",
+    "nome": "Costa surface",
+    "famiglia": "Superfici minime moderne",
+    "rappresentazione": "numerica / Weierstrass",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Non banale per script semplice."
+  },
+  {
+    "indice_globale": 34,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/034_Gyroid",
+    "nome": "Gyroid",
+    "famiglia": "Superfici minime periodiche TPMS",
+    "rappresentazione": "implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Approssimazione implicita trigonometrica."
+  },
+  {
+    "indice_globale": 35,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/035_Schwarz_P_surface",
+    "nome": "Schwarz P surface",
+    "famiglia": "TPMS",
+    "rappresentazione": "implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie periodica."
+  },
+  {
+    "indice_globale": 36,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/036_Schwarz_D_surface",
+    "nome": "Schwarz D surface",
+    "famiglia": "TPMS",
+    "rappresentazione": "implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie periodica diamond."
+  },
+  {
+    "indice_globale": 37,
+    "categoria": "04_SUPERFICI_MINIME",
+    "cartella": "04_SUPERFICI_MINIME/037_Henneberg_surface",
+    "nome": "Henneberg surface",
+    "famiglia": "Superfici minime non orientabili",
+    "rappresentazione": "parametrica",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Da verificare formula e dominio."
+  },
+  {
+    "indice_globale": 38,
+    "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/038_Nastro_di_Mobius",
+    "nome": "Nastro di Mobius",
+    "famiglia": "Non orientabili con bordo",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Una sola faccia e un solo bordo."
+  },
+  {
+    "indice_globale": 39,
+    "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/039_Bottiglia_di_Klein",
+    "nome": "Bottiglia di Klein",
+    "famiglia": "Non orientabili chiuse",
+    "rappresentazione": "immersione parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "In R3 si auto-interseca."
+  },
+  {
+    "indice_globale": 40,
+    "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/040_Cross_cap",
+    "nome": "Cross cap",
+    "famiglia": "Piano proiettivo reale / singolarita'",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Immersione singolare."
+  },
+  {
+    "indice_globale": 41,
+    "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/041_Roman_surface_Steiner",
+    "nome": "Roman surface Steiner",
+    "famiglia": "Piano proiettivo reale",
+    "rappresentazione": "parametrica / implicita",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Superficie di Steiner."
+  },
+  {
+    "indice_globale": 42,
+    "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/042_Boy_surface",
+    "nome": "Boy surface",
+    "famiglia": "Piano proiettivo reale",
+    "rappresentazione": "parametrica complessa",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Immersione senza bordo; formula non elementare."
+  },
+  {
+    "indice_globale": 43,
+    "categoria": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "cartella": "05_NON_ORIENTABILI_E_PROIETTIVE/043_Piano_proiettivo_reale_RP2",
+    "nome": "Piano proiettivo reale RP2",
+    "famiglia": "Topologia proiettiva",
+    "rappresentazione": "astratta / immersione",
+    "stato": "ASTRATTA_NON_3D_DIRETTA",
+    "note": "Non embeddabile in R3 senza auto-intersezioni."
+  },
+  {
+    "indice_globale": 44,
+    "categoria": "06_RIGATE_E_SVILUPPABILI",
+    "cartella": "06_RIGATE_E_SVILUPPABILI/044_Superficie_rigata_generica",
+    "nome": "Superficie rigata generica",
+    "famiglia": "Rigate",
+    "rappresentazione": "a(u)+v*b(u)",
+    "stato": "FORMULA_NOTA",
+    "note": "Schema base per generatrici lineari."
+  },
+  {
+    "indice_globale": 45,
+    "categoria": "06_RIGATE_E_SVILUPPABILI",
+    "cartella": "06_RIGATE_E_SVILUPPABILI/045_Plucker_conoid",
+    "nome": "Plucker conoid",
+    "famiglia": "Conoidi / rigate",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie rigata classica."
+  },
+  {
+    "indice_globale": 46,
+    "categoria": "06_RIGATE_E_SVILUPPABILI",
+    "cartella": "06_RIGATE_E_SVILUPPABILI/046_Tangent_developable",
+    "nome": "Tangent developable",
+    "famiglia": "Sviluppabili",
+    "rappresentazione": "curva + tangente",
+    "stato": "FORMULA_NOTA",
+    "note": "Generata dalle tangenti di una curva."
+  },
+  {
+    "indice_globale": 47,
+    "categoria": "06_RIGATE_E_SVILUPPABILI",
+    "cartella": "06_RIGATE_E_SVILUPPABILI/047_Developable_da_curva_spaziale",
+    "nome": "Developable da curva spaziale",
+    "famiglia": "Sviluppabili",
+    "rappresentazione": "curva + frame",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Dipende dalla curva guida."
+  },
+  {
+    "indice_globale": 48,
+    "categoria": "06_RIGATE_E_SVILUPPABILI",
+    "cartella": "06_RIGATE_E_SVILUPPABILI/048_Conoide_sinusoidale",
+    "nome": "Conoide sinusoidale",
+    "famiglia": "Rigate generative",
+    "rappresentazione": "parametrica",
+    "stato": "VARIANTE_GENERATIVA",
+    "note": "Utile per architettura e pattern."
+  },
+  {
+    "indice_globale": 49,
+    "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+    "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/049_Spirale_archimedea_estrusa",
+    "nome": "Spirale archimedea estrusa",
+    "famiglia": "Spirali",
+    "rappresentazione": "curva + sweep",
+    "stato": "FORMULA_NOTA",
+    "note": "r = a + b*t."
+  },
+  {
+    "indice_globale": 50,
+    "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+    "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/050_Spirale_logaritmica",
+    "nome": "Spirale logaritmica",
+    "famiglia": "Spirali",
+    "rappresentazione": "curva + sweep",
+    "stato": "FORMULA_NOTA",
+    "note": "r = a*exp(b*t)."
+  },
+  {
+    "indice_globale": 51,
+    "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+    "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/051_Conchiglia_logaritmica",
+    "nome": "Conchiglia logaritmica",
+    "famiglia": "Crescita naturale",
+    "rappresentazione": "parametrica",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Modello shell parametrico."
+  },
+  {
+    "indice_globale": 52,
+    "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+    "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/052_Superficie_di_Dini",
+    "nome": "Superficie di Dini",
+    "famiglia": "Superfici a curvatura negativa",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Superficie elicoidale con crescita logaritmica."
+  },
+  {
+    "indice_globale": 53,
+    "categoria": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+    "cartella": "07_SPIRALI_CONCHIGLIE_E_CRESCITA/053_Elicospirale_tubolare",
+    "nome": "Elicospirale tubolare",
+    "famiglia": "Curve spaziali + tubi",
+    "rappresentazione": "curva + tubo",
+    "stato": "FORMULA_NOTA",
+    "note": "Elica con raggio variabile."
+  },
+  {
+    "indice_globale": 54,
+    "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+    "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/054_Sfera_armonica",
+    "nome": "Sfera armonica",
+    "famiglia": "Armoniche sferiche",
+    "rappresentazione": "radiale su sfera",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "r = f(theta, phi)."
+  },
+  {
+    "indice_globale": 55,
+    "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+    "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/055_Sfera_ondulata",
+    "nome": "Sfera ondulata",
+    "famiglia": "Deformazioni radiali",
+    "rappresentazione": "parametrica",
+    "stato": "VARIANTE_GENERATIVA",
+    "note": "Sfera con perturbazione sinusoidale."
+  },
+  {
+    "indice_globale": 56,
+    "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+    "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/056_Sfera_geodetica",
+    "nome": "Sfera geodetica",
+    "famiglia": "Mesh / triangolazioni",
+    "rappresentazione": "mesh",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Piu' naturale come mesh triangolata."
+  },
+  {
+    "indice_globale": 57,
+    "categoria": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+    "cartella": "08_SFERICHE_DEFORMATE_E_ARMONICHE/057_Sfera_con_rumore",
+    "nome": "Sfera con rumore",
+    "famiglia": "Deformazioni procedurali",
+    "rappresentazione": "radiale + noise",
+    "stato": "VARIANTE_GENERATIVA",
+    "note": "Richiede funzione noise."
+  },
+  {
+    "indice_globale": 58,
+    "categoria": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+    "cartella": "09_SUPERQUADRICHE_E_SUPERFORMULA/058_Superellissoide",
+    "nome": "Superellissoide",
+    "famiglia": "Superquadriche",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Esponenti controllano squadratura."
+  },
+  {
+    "indice_globale": 59,
+    "categoria": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+    "cartella": "09_SUPERQUADRICHE_E_SUPERFORMULA/059_Supercilindro",
+    "nome": "Supercilindro",
+    "famiglia": "Superquadriche",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Sezioni superellittiche."
+  },
+  {
+    "indice_globale": 60,
+    "categoria": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+    "cartella": "09_SUPERQUADRICHE_E_SUPERFORMULA/060_Supertoroide",
+    "nome": "Supertoroide",
+    "famiglia": "Superquadriche toroidali",
+    "rappresentazione": "parametrica",
+    "stato": "FORMULA_NOTA",
+    "note": "Toro con esponenti superellittici."
+  },
+  {
+    "indice_globale": 61,
+    "categoria": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+    "cartella": "09_SUPERQUADRICHE_E_SUPERFORMULA/061_Superformula_2D",
+    "nome": "Superformula 2D",
+    "famiglia": "Gielis / forme organiche",
+    "rappresentazione": "polare",
+    "stato": "FORMULA_NOTA",
+    "note": "Base per profili planari."
+  },
+  {
+    "indice_globale": 62,
+    "categoria": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+    "cartella": "09_SUPERQUADRICHE_E_SUPERFORMULA/062_Superformula_3D",
+    "nome": "Superformula 3D",
+    "famiglia": "Gielis / forme organiche",
+    "rappresentazione": "sferica",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Estensione 3D tramite due superformule."
+  },
+  {
+    "indice_globale": 63,
+    "categoria": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+    "cartella": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/063_Whitney_umbrella",
+    "nome": "Whitney umbrella",
+    "famiglia": "Singolarita'",
+    "rappresentazione": "parametrica / implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Pinch point."
+  },
+  {
+    "indice_globale": 64,
+    "categoria": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+    "cartella": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/064_Monkey_saddle",
+    "nome": "Monkey saddle",
+    "famiglia": "Superfici algebriche",
+    "rappresentazione": "esplicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Sella con tre valli."
+  },
+  {
+    "indice_globale": 65,
+    "categoria": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+    "cartella": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/065_Swallowtail",
+    "nome": "Swallowtail",
+    "famiglia": "Catastrofi / singolarita'",
+    "rappresentazione": "parametrica",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Singolarita' catastrofica."
+  },
+  {
+    "indice_globale": 66,
+    "categoria": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+    "cartella": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/066_Cayley_cubic",
+    "nome": "Cayley cubic",
+    "famiglia": "Superfici algebriche",
+    "rappresentazione": "implicita",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Cubica con nodi."
+  },
+  {
+    "indice_globale": 67,
+    "categoria": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+    "cartella": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE/067_Metaballs_implicite",
+    "nome": "Metaballs implicite",
+    "famiglia": "Level set / SDF",
+    "rappresentazione": "implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Somma di campi scalari."
+  },
+  {
+    "indice_globale": 68,
+    "categoria": "11_FRATTALI_E_RICORSIVE",
+    "cartella": "11_FRATTALI_E_RICORSIVE/068_Menger_sponge",
+    "nome": "Menger sponge",
+    "famiglia": "Frattali 3D",
+    "rappresentazione": "ricorsiva / mesh",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Non superficie parametrica semplice."
+  },
+  {
+    "indice_globale": 69,
+    "categoria": "11_FRATTALI_E_RICORSIVE",
+    "cartella": "11_FRATTALI_E_RICORSIVE/069_Sierpinski_tetrahedron",
+    "nome": "Sierpinski tetrahedron",
+    "famiglia": "Frattali 3D",
+    "rappresentazione": "ricorsiva / mesh",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Costruzione iterativa."
+  },
+  {
+    "indice_globale": 70,
+    "categoria": "11_FRATTALI_E_RICORSIVE",
+    "cartella": "11_FRATTALI_E_RICORSIVE/070_Koch_surface",
+    "nome": "Koch surface",
+    "famiglia": "Frattali",
+    "rappresentazione": "ricorsiva",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Richiede algoritmo iterativo."
+  },
+  {
+    "indice_globale": 71,
+    "categoria": "11_FRATTALI_E_RICORSIVE",
+    "cartella": "11_FRATTALI_E_RICORSIVE/071_Julia_terrain",
+    "nome": "Julia terrain",
+    "famiglia": "Frattali / campi scalari",
+    "rappresentazione": "campo + altezza",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Visualizzabile come heightfield."
+  },
+  {
+    "indice_globale": 72,
+    "categoria": "11_FRATTALI_E_RICORSIVE",
+    "cartella": "11_FRATTALI_E_RICORSIVE/072_Mandelbrot_heightfield",
+    "nome": "Mandelbrot heightfield",
+    "famiglia": "Frattali / campi scalari",
+    "rappresentazione": "campo + altezza",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Non e' superficie classica liscia."
+  },
+  {
+    "indice_globale": 73,
+    "categoria": "12_ONDE_CAMPI_E_PATTERN",
+    "cartella": "12_ONDE_CAMPI_E_PATTERN/073_Griglia_sinusoidale",
+    "nome": "Griglia sinusoidale",
+    "famiglia": "Campi scalari",
+    "rappresentazione": "z=f(x,y)",
+    "stato": "FORMULA_NOTA",
+    "note": "Heightfield."
+  },
+  {
+    "indice_globale": 74,
+    "categoria": "12_ONDE_CAMPI_E_PATTERN",
+    "cartella": "12_ONDE_CAMPI_E_PATTERN/074_Interferenza_radiale",
+    "nome": "Interferenza radiale",
+    "famiglia": "Onde",
+    "rappresentazione": "z=f(x,y)",
+    "stato": "FORMULA_NOTA",
+    "note": "Somma di onde circolari."
+  },
+  {
+    "indice_globale": 75,
+    "categoria": "12_ONDE_CAMPI_E_PATTERN",
+    "cartella": "12_ONDE_CAMPI_E_PATTERN/075_Superficie_di_Bessel",
+    "nome": "Superficie di Bessel",
+    "famiglia": "Funzioni speciali",
+    "rappresentazione": "z=f(r)",
+    "stato": "FORMULA_NOTA",
+    "note": "Richiede funzione di Bessel."
+  },
+  {
+    "indice_globale": 76,
+    "categoria": "12_ONDE_CAMPI_E_PATTERN",
+    "cartella": "12_ONDE_CAMPI_E_PATTERN/076_Gaussian_bumps",
+    "nome": "Gaussian bumps",
+    "famiglia": "Campi scalari",
+    "rappresentazione": "z=f(x,y)",
+    "stato": "FORMULA_NOTA",
+    "note": "Somma di gaussiane."
+  },
+  {
+    "indice_globale": 77,
+    "categoria": "12_ONDE_CAMPI_E_PATTERN",
+    "cartella": "12_ONDE_CAMPI_E_PATTERN/077_Voronoi_relief",
+    "nome": "Voronoi relief",
+    "famiglia": "Pattern computazionale",
+    "rappresentazione": "mesh / campo",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Richiede generazione Voronoi."
+  },
+  {
+    "indice_globale": 78,
+    "categoria": "12_ONDE_CAMPI_E_PATTERN",
+    "cartella": "12_ONDE_CAMPI_E_PATTERN/078_Reaction_diffusion_surface",
+    "nome": "Reaction diffusion surface",
+    "famiglia": "Pattern dinamici",
+    "rappresentazione": "simulazione / campo",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Non e' formula statica semplice."
+  },
+  {
+    "indice_globale": 79,
+    "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+    "cartella": "13_CAD_SPLINE_E_SUBDIVISION/079_Superficie_di_Bezier",
+    "nome": "Superficie di Bezier",
+    "famiglia": "CAD / superfici polinomiali",
+    "rappresentazione": "punti di controllo",
+    "stato": "FORMULA_NOTA",
+    "note": "Patch Bezier bicubica o generale."
+  },
+  {
+    "indice_globale": 80,
+    "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+    "cartella": "13_CAD_SPLINE_E_SUBDIVISION/080_Superficie_B_spline",
+    "nome": "Superficie B-spline",
+    "famiglia": "CAD / spline",
+    "rappresentazione": "punti di controllo + nodi",
+    "stato": "FORMULA_NOTA",
+    "note": "Base per NURBS."
+  },
+  {
+    "indice_globale": 81,
+    "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+    "cartella": "13_CAD_SPLINE_E_SUBDIVISION/081_Superficie_NURBS",
+    "nome": "Superficie NURBS",
+    "famiglia": "CAD",
+    "rappresentazione": "punti pesati + nodi",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Richiede pesi e knot vector."
+  },
+  {
+    "indice_globale": 82,
+    "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+    "cartella": "13_CAD_SPLINE_E_SUBDIVISION/082_Coons_patch",
+    "nome": "Coons patch",
+    "famiglia": "CAD / interpolazione bordi",
+    "rappresentazione": "curve bordo",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Patch definita da quattro curve."
+  },
+  {
+    "indice_globale": 83,
+    "categoria": "13_CAD_SPLINE_E_SUBDIVISION",
+    "cartella": "13_CAD_SPLINE_E_SUBDIVISION/083_Catmull_Clark_subdivision",
+    "nome": "Catmull Clark subdivision",
+    "famiglia": "Subdivision surfaces",
+    "rappresentazione": "mesh iterativa",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Algoritmo iterativo."
+  },
+  {
+    "indice_globale": 84,
+    "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+    "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/084_Complesso_simpliciale",
+    "nome": "Complesso simpliciale",
+    "famiglia": "Topologia discreta",
+    "rappresentazione": "vertici spigoli facce",
+    "stato": "ASTRATTA_DISCRETA",
+    "note": "Struttura combinatoria."
+  },
+  {
+    "indice_globale": 85,
+    "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+    "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/085_Mesh_triangolare_generica",
+    "nome": "Mesh triangolare generica",
+    "famiglia": "Mesh",
+    "rappresentazione": "V E F",
+    "stato": "FORMATO_DATI",
+    "note": "Richiede vertici e facce."
+  },
+  {
+    "indice_globale": 86,
+    "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+    "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/086_Mesh_quadrangolare_generica",
+    "nome": "Mesh quadrangolare generica",
+    "famiglia": "Mesh",
+    "rappresentazione": "V E F",
+    "stato": "FORMATO_DATI",
+    "note": "Utile per SubD e CAD organico."
+  },
+  {
+    "indice_globale": 87,
+    "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+    "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/087_Triangolazione_Delaunay",
+    "nome": "Triangolazione Delaunay",
+    "famiglia": "Geometria computazionale",
+    "rappresentazione": "algoritmica",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Da punti a triangolazione."
+  },
+  {
+    "indice_globale": 88,
+    "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+    "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/088_Diagramma_Voronoi_3D",
+    "nome": "Diagramma Voronoi 3D",
+    "famiglia": "Geometria computazionale",
+    "rappresentazione": "algoritmica",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Celle da siti."
+  },
+  {
+    "indice_globale": 89,
+    "categoria": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE",
+    "cartella": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/089_Sfera_S3",
+    "nome": "Sfera S3",
+    "famiglia": "Varieta' 3D",
+    "rappresentazione": "astratta / proiezione",
+    "stato": "ASTRATTA_NON_R3",
+    "note": "Richiede proiezione o sezioni."
+  },
+  {
+    "indice_globale": 90,
+    "categoria": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE",
+    "cartella": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/090_Spazi_lente",
+    "nome": "Spazi lente",
+    "famiglia": "Topologia 3D",
+    "rappresentazione": "quoziente",
+    "stato": "ASTRATTA_NON_R3",
+    "note": "Non direttamente superficie R3."
+  },
+  {
+    "indice_globale": 91,
+    "categoria": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE",
+    "cartella": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/091_Superficie_iperbolica_compatta",
+    "nome": "Superficie iperbolica compatta",
+    "famiglia": "Geometria iperbolica",
+    "rappresentazione": "mesh / modello astratto",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Visualizzabile con modelli o immersioni."
+  },
+  {
+    "indice_globale": 92,
+    "categoria": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE",
+    "cartella": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE/092_Calabi_Yau_visualizzazione",
+    "nome": "Calabi Yau visualizzazione",
+    "famiglia": "Geometria complessa",
+    "rappresentazione": "sezione/proiezione",
+    "stato": "ASTRATTA_NON_R3",
+    "note": "Solo visualizzazioni parziali."
+  },
+  {
+    "indice_globale": 93,
+    "categoria": "16_ARCHITETTONICHE_E_FORM_FINDING",
+    "cartella": "16_ARCHITETTONICHE_E_FORM_FINDING/093_Gridshell",
+    "nome": "Gridshell",
+    "famiglia": "Architettura geometrica",
+    "rappresentazione": "mesh / curve",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Struttura reticolare curva."
+  },
+  {
+    "indice_globale": 94,
+    "categoria": "16_ARCHITETTONICHE_E_FORM_FINDING",
+    "cartella": "16_ARCHITETTONICHE_E_FORM_FINDING/094_Membrana_tensile",
+    "nome": "Membrana tensile",
+    "famiglia": "Form finding",
+    "rappresentazione": "mesh + simulazione",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Richiede vincoli e rilassamento."
+  },
+  {
+    "indice_globale": 95,
+    "categoria": "16_ARCHITETTONICHE_E_FORM_FINDING",
+    "cartella": "16_ARCHITETTONICHE_E_FORM_FINDING/095_Cupola_geodetica",
+    "nome": "Cupola geodetica",
+    "famiglia": "Strutture triangolate",
+    "rappresentazione": "mesh",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Suddivisione della sfera."
+  },
+  {
+    "indice_globale": 96,
+    "categoria": "16_ARCHITETTONICHE_E_FORM_FINDING",
+    "cartella": "16_ARCHITETTONICHE_E_FORM_FINDING/096_Shell_funicolare",
+    "nome": "Shell funicolare",
+    "famiglia": "Strutture",
+    "rappresentazione": "mesh + equilibrio",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Piu' simulazione che formula diretta."
+  },
+  {
+    "indice_globale": 97,
+    "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+    "cartella": "17_CURVE_FRAME_TUBI_OFFSET/097_Tube_surface_generica",
+    "nome": "Tube surface generica",
+    "famiglia": "Tubi su curve",
+    "rappresentazione": "curva + frame",
+    "stato": "FORMULA_NOTA",
+    "note": "Schema fondamentale per sweep."
+  },
+  {
+    "indice_globale": 98,
+    "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+    "cartella": "17_CURVE_FRAME_TUBI_OFFSET/098_Pipe_con_raggio_variabile",
+    "nome": "Pipe con raggio variabile",
+    "famiglia": "Tubi su curve",
+    "rappresentazione": "curva + funzione r(t)",
+    "stato": "FORMULA_NOTA",
+    "note": "Raggio controllato da funzione."
+  },
+  {
+    "indice_globale": 99,
+    "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+    "cartella": "17_CURVE_FRAME_TUBI_OFFSET/099_Offset_surface",
+    "nome": "Offset surface",
+    "famiglia": "Superfici parallele",
+    "rappresentazione": "superficie + normali",
+    "stato": "DA_PARAMETRIZZARE",
+    "note": "Richiede normali stabili."
+  },
+  {
+    "indice_globale": 100,
+    "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+    "cartella": "17_CURVE_FRAME_TUBI_OFFSET/100_Evoluta_di_superficie",
+    "nome": "Evoluta di superficie",
+    "famiglia": "Geometria differenziale",
+    "rappresentazione": "differenziale",
+    "stato": "DA_APPROFONDIRE",
+    "note": "Concetto avanzato."
+  },
+  {
+    "indice_globale": 101,
+    "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+    "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/101_SDF_sfera",
+    "nome": "SDF sfera",
+    "famiglia": "Signed distance field",
+    "rappresentazione": "implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Campo distanza firmata."
+  },
+  {
+    "indice_globale": 102,
+    "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+    "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/102_SDF_toro",
+    "nome": "SDF toro",
+    "famiglia": "Signed distance field",
+    "rappresentazione": "implicita",
+    "stato": "FORMULA_NOTA",
+    "note": "Utile per modellazione implicita."
+  },
+  {
+    "indice_globale": 103,
+    "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+    "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/103_Boolean_union_SDF",
+    "nome": "Boolean union SDF",
+    "famiglia": "Modellazione implicita",
+    "rappresentazione": "min/max/smooth min",
+    "stato": "FORMULA_NOTA",
+    "note": "Unioni e sottrazioni su campi."
+  },
+  {
+    "indice_globale": 104,
+    "categoria": "18_IMPLICITE_SDF_E_LEVEL_SET",
+    "cartella": "18_IMPLICITE_SDF_E_LEVEL_SET/104_Level_set_generico",
+    "nome": "Level set generico",
+    "famiglia": "Superfici implicite",
+    "rappresentazione": "F(x,y,z)=0",
+    "stato": "SCHEMA_GENERALE",
+    "note": "Base per superfici da campo scalare."
+  }
+]

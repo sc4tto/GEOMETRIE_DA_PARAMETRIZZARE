@@ -1,0 +1,10 @@
+{
+  "indice_globale": 87,
+  "categoria": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+  "cartella": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA/087_Triangolazione_Delaunay",
+  "nome": "Triangolazione Delaunay",
+  "famiglia": "Geometria computazionale",
+  "rappresentazione": "algoritmica",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Da punti a triangolazione."
+}

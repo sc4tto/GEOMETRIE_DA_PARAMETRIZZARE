@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+100
+
+CATEGORIA
+---------
+17_CURVE_FRAME_TUBI_OFFSET
+
+NOME FORMA
+----------
+Evoluta di superficie
+
+FAMIGLIA
+--------
+Geometria differenziale
+
+RAPPRESENTAZIONE TARGET
+----------------------
+differenziale
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+DA_APPROFONDIRE
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Concetto avanzato.

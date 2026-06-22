@@ -1,0 +1,10 @@
+{
+  "indice_globale": 99,
+  "categoria": "17_CURVE_FRAME_TUBI_OFFSET",
+  "cartella": "17_CURVE_FRAME_TUBI_OFFSET/099_Offset_surface",
+  "nome": "Offset surface",
+  "famiglia": "Superfici parallele",
+  "rappresentazione": "superficie + normali",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Richiede normali stabili."
+}

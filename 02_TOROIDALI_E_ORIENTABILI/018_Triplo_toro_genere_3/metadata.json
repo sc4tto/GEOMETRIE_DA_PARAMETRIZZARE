@@ -1,0 +1,10 @@
+{
+  "indice_globale": 18,
+  "categoria": "02_TOROIDALI_E_ORIENTABILI",
+  "cartella": "02_TOROIDALI_E_ORIENTABILI/018_Triplo_toro_genere_3",
+  "nome": "Triplo toro genere 3",
+  "famiglia": "Superfici orientabili di genere alto",
+  "rappresentazione": "mesh o implicita",
+  "stato": "DA_PARAMETRIZZARE",
+  "note": "Topologia con tre manici."
+}

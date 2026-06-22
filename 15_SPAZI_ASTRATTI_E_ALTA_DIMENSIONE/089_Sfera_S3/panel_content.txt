@@ -1,0 +1,51 @@
+INDICE GLOBALE
+--------------
+89
+
+CATEGORIA
+---------
+15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE
+
+NOME FORMA
+----------
+Sfera S3
+
+FAMIGLIA
+--------
+Varieta' 3D
+
+RAPPRESENTAZIONE TARGET
+----------------------
+astratta / proiezione
+
+STATO PARAMETRIZZAZIONE
+-----------------------
+ASTRATTA_NON_R3
+
+PANEL X
+-------
+DA_COMPILARE
+
+PANEL Y
+-------
+DA_COMPILARE
+
+PANEL Z
+-------
+DA_COMPILARE
+
+PANEL U DOMAIN
+--------------
+DA_COMPILARE
+
+PANEL V DOMAIN
+--------------
+DA_COMPILARE
+
+PARAMETRI / SLIDERS FUTURI
+--------------------------
+DA_COMPILARE
+
+NOTE
+----
+Richiede proiezione o sezioni.
