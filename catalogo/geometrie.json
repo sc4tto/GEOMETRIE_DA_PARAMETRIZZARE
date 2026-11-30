@@ -7,7 +7,15 @@
     "famiglia": "Quadriche / superfici classiche",
     "rappresentazione": "parametrica e implicita",
     "stato": "FORMULA_NOTA",
-    "note": "Base per deformazioni radiali."
+    "note": "Base per deformazioni radiali.",
+    "formula": {
+      "x": "r * cos(u) * sin(v)",
+      "y": "r * sin(u) * sin(v)",
+      "z": "r * cos(v)",
+      "u_domain": "0 → 2π",
+      "v_domain": "0 → π",
+      "parameters": "r · raggio (slider positivo; valore iniziale consigliato: 10)"
+    }
   },
   {
     "indice_globale": 2,
