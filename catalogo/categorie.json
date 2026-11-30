@@ -1,0 +1,153 @@
+[
+  {
+    "id": "01_CLASSICHE_QUADRICHE_E_BASE",
+    "forme": 11,
+    "stati": {
+      "FORMULA_NOTA": 11
+    }
+  },
+  {
+    "id": "02_TOROIDALI_E_ORIENTABILI",
+    "forme": 8,
+    "stati": {
+      "FORMULA_NOTA": 4,
+      "DA_APPROFONDIRE": 1,
+      "DA_PARAMETRIZZARE": 3
+    }
+  },
+  {
+    "id": "03_NODI_LINK_E_TUBI",
+    "forme": 7,
+    "stati": {
+      "FORMULA_NOTA": 5,
+      "DA_PARAMETRIZZARE": 2
+    }
+  },
+  {
+    "id": "04_SUPERFICI_MINIME",
+    "forme": 11,
+    "stati": {
+      "FORMULA_NOTA": 7,
+      "DA_PARAMETRIZZARE": 2,
+      "DA_APPROFONDIRE": 2
+    }
+  },
+  {
+    "id": "05_NON_ORIENTABILI_E_PROIETTIVE",
+    "forme": 6,
+    "stati": {
+      "FORMULA_NOTA": 3,
+      "DA_PARAMETRIZZARE": 1,
+      "DA_APPROFONDIRE": 1,
+      "ASTRATTA_NON_3D_DIRETTA": 1
+    }
+  },
+  {
+    "id": "06_RIGATE_E_SVILUPPABILI",
+    "forme": 5,
+    "stati": {
+      "FORMULA_NOTA": 3,
+      "DA_PARAMETRIZZARE": 1,
+      "VARIANTE_GENERATIVA": 1
+    }
+  },
+  {
+    "id": "07_SPIRALI_CONCHIGLIE_E_CRESCITA",
+    "forme": 5,
+    "stati": {
+      "FORMULA_NOTA": 4,
+      "DA_PARAMETRIZZARE": 1
+    }
+  },
+  {
+    "id": "08_SFERICHE_DEFORMATE_E_ARMONICHE",
+    "forme": 4,
+    "stati": {
+      "DA_PARAMETRIZZARE": 2,
+      "VARIANTE_GENERATIVA": 2
+    }
+  },
+  {
+    "id": "09_SUPERQUADRICHE_E_SUPERFORMULA",
+    "forme": 5,
+    "stati": {
+      "FORMULA_NOTA": 4,
+      "DA_PARAMETRIZZARE": 1
+    }
+  },
+  {
+    "id": "10_ALGEBRICHE_SINGOLARI_E_IMPLICITE",
+    "forme": 5,
+    "stati": {
+      "FORMULA_NOTA": 3,
+      "DA_PARAMETRIZZARE": 2
+    }
+  },
+  {
+    "id": "11_FRATTALI_E_RICORSIVE",
+    "forme": 5,
+    "stati": {
+      "DA_PARAMETRIZZARE": 5
+    }
+  },
+  {
+    "id": "12_ONDE_CAMPI_E_PATTERN",
+    "forme": 6,
+    "stati": {
+      "FORMULA_NOTA": 4,
+      "DA_PARAMETRIZZARE": 1,
+      "DA_APPROFONDIRE": 1
+    }
+  },
+  {
+    "id": "13_CAD_SPLINE_E_SUBDIVISION",
+    "forme": 5,
+    "stati": {
+      "FORMULA_NOTA": 2,
+      "DA_APPROFONDIRE": 1,
+      "DA_PARAMETRIZZARE": 2
+    }
+  },
+  {
+    "id": "14_MESH_COMPLESSI_E_TOPOLOGIA_DISCRETA",
+    "forme": 5,
+    "stati": {
+      "ASTRATTA_DISCRETA": 1,
+      "FORMATO_DATI": 2,
+      "DA_PARAMETRIZZARE": 2
+    }
+  },
+  {
+    "id": "15_SPAZI_ASTRATTI_E_ALTA_DIMENSIONE",
+    "forme": 4,
+    "stati": {
+      "ASTRATTA_NON_R3": 3,
+      "DA_APPROFONDIRE": 1
+    }
+  },
+  {
+    "id": "16_ARCHITETTONICHE_E_FORM_FINDING",
+    "forme": 4,
+    "stati": {
+      "DA_PARAMETRIZZARE": 2,
+      "DA_APPROFONDIRE": 2
+    }
+  },
+  {
+    "id": "17_CURVE_FRAME_TUBI_OFFSET",
+    "forme": 4,
+    "stati": {
+      "FORMULA_NOTA": 2,
+      "DA_PARAMETRIZZARE": 1,
+      "DA_APPROFONDIRE": 1
+    }
+  },
+  {
+    "id": "18_IMPLICITE_SDF_E_LEVEL_SET",
+    "forme": 4,
+    "stati": {
+      "FORMULA_NOTA": 3,
+      "SCHEMA_GENERALE": 1
+    }
+  }
+]
