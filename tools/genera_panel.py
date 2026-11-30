@@ -60,7 +60,7 @@ def render_panel(shape: dict[str, Any]) -> str:
         ("PANEL U DOMAIN", panel_value(shape, "u_domain")),
         ("PANEL V DOMAIN", panel_value(shape, "v_domain")),
         ("PARAMETRI / SLIDERS FUTURI", panel_value(shape, "parameters")),
-        ("NOTE", shape.get("notes", "DA_COMPILARE")),
+        ("NOTE", shape.get("note", shape.get("notes", "DA_COMPILARE"))),
     ]
     return "\n\n".join(f"{title}\n{'-' * len(title)}\n{value}" for title, value in fields) + "\n"
 
